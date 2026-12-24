@@ -4,20 +4,41 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="打开 Filo 的离线示例，看看「沿岸影展」的开场短片改得怎么样了。里面的对话和文件都是虚构的。你可以点按钮、试审批、写回复，电脑和模型都收不到消息。">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; font-src 'none'; object-src 'none'; script-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; font-src 'self' file:; object-src 'none'; script-src 'none'; form-action 'none'; base-uri 'none'">
 <title>Filo · 只有手机也能试</title>
-<link rel="alternate" hreflang="zh-CN" href="demo.html"><link rel="alternate" hreflang="en" href="../en/demo.html">
+<meta name="description" content="打开 Filo 的离线示例，看看「沿岸影展」的开场短片改得怎么样了。里面的对话和文件都是虚构的。你可以点按钮、试审批、写回复，电脑和模型都收不到消息。">
+<link rel="canonical" href="https://weirshaw.github.io/Filo/preview/docs/zh-CN/demo.html">
+<link rel="alternate" hreflang="zh-CN" href="demo.html">
+<link rel="alternate" hreflang="en" href="../en/demo.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Filo">
+<meta property="og:title" content="Filo · 只有手机也能试">
+<meta property="og:description" content="打开 Filo 的离线示例，看看「沿岸影展」的开场短片改得怎么样了。里面的对话和文件都是虚构的。你可以点按钮、试审批、写回复，电脑和模型都收不到消息。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://weirshaw.github.io/Filo/preview/docs/zh-CN/demo.html">
+<meta property="og:image" content="https://weirshaw.github.io/Filo/preview/assets/filo-zh.png">
+<meta property="og:image:alt" content="Filo 在安卓手机上接续电脑里的对话">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="../../assets/filo.png">
-<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../style.css?v=399500c165">
 </head>
 <body class="guide reader page-demo">
-<a href="#main" class="skip">跳到正文</a>
-<header class="masthead"><nav class="nav frame" aria-label="主菜单"><a href="../../../index.html" class="word"><img width="39" height="39" src="../../assets/filo.png" alt="">Filo</a><div class="navlinks"><a href="../../../index.html" class="nav0">产品主页</a><a href="start.html" class="nav1">使用指南</a><a href="../../README.html" class="nav2">README</a><a href="help.html" class="nav3">常见问题</a></div><a href="../en/demo.html" class="lang" hreflang="en"><svg class="actionicon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.6"/><path d="M2.5 12h19M12 2.4c-5.9 6-5.9 13.2 0 19.2 5.9-6 5.9-13.2 0-19.2Z"/></svg>English</a></nav></header>
-<main id="main" class="frame readgrid"><aside class="leftdoc"><nav class="toc" aria-label="指南目录"><h3>第一次用</h3><a href="demo.html" class="sel" aria-current="page">手机离线体验</a><a href="download.html">安装与更新</a><a href="start.html">第一次连接</a><h3>日常使用</h3><a href="agents.html">对话与智能体</a><a href="remote.html">远程连接</a><a href="privacy.html">数据与权限</a><h3>帮助</h3><a href="help.html">常见问题</a><a href="../../SECURITY.html">安全反馈</a></nav></aside><details class="drawer"><summary><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4q4-2 9 1 5-3 9-1v15q-5-2-9 1-4-3-9-1zM12 5v15"/></svg><span>指南目录</span><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div><nav class="toc" aria-label="指南目录"><h3>第一次用</h3><a href="demo.html" class="sel" aria-current="page">手机离线体验</a><a href="download.html">安装与更新</a><a href="start.html">第一次连接</a><h3>日常使用</h3><a href="agents.html">对话与智能体</a><a href="remote.html">远程连接</a><a href="privacy.html">数据与权限</a><h3>帮助</h3><a href="help.html">常见问题</a><a href="../../SECURITY.html">安全反馈</a></nav><nav class="indexnav" aria-label="这一页"><h3>这一页</h3><a href="#open">进入示例</a><a href="#find">找到对话</a><a href="#review">试一次审批</a><a href="#write">写回复和退出</a></nav></div></details><article class="prose bodycopy"><div class="crumb"><a href="../../../index.html">Filo</a><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>使用指南<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><b>手机离线体验</b></div><h1>只有手机也能试</h1>
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+ <nav class="nav frame" aria-label="页面导航">
+  <a href="../../../index.html" class="word"><img width="36" height="36" src="../../assets/filo.png" alt="">Filo</a>
+  <div class="navlinks"><a href="../../../index.html#tour">功能</a><a href="../../../index.html#start">快速上手</a><a href="start.html">使用指南</a><a href="../../../index.html#faq">常见问题</a></div>
+  <div class="utils">
+   <a class="lang" href="../en/demo.html" hreflang="en" lang="en"><svg aria-hidden="true" class="ico i-globe" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2.4 12h19.2M12 2.4Q3.7 12 12 21.6T12 2.4ZM21.6 12A9.6 9.6 0 1 1 2.4 12a9.6 9.6 0 1 1 19.2 0Z"/></svg>English</a>
+   <a class="source" aria-label="Filo · GitHub" href="https://github.com/Weirshaw/Filo"><svg aria-hidden="true" class="ico github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.26.8-.56v-2.2c-3.7.81-4.47-1.58-4.47-1.58-.6-1.5-1.46-1.9-1.46-1.9-1.19-.81.1-.8.1-.8 1.31.09 2.01 1.36 2.01 1.36 1.16 2.01 3.06 1.43 3.81 1.09.11-.84.45-1.42.84-1.75-2.94-.33-6.03-1.46-6.03-6.49 0-1.44.52-2.6 1.36-3.53-.13-.33-.59-1.67.13-3.46 0 0 1.11-.35 3.63 1.35a12.9 12.9 0 0 1 6.61 0c2.53-1.7 3.63-1.35 3.63-1.35.72 1.79.26 3.13.13 3.46a5.08 5.08 0 0 1 1.36 3.53c0 5.05-3.1 6.16-6.05 6.49.47.41.9 1.2.9 2.45v3.33c0 .32.21.67.82.56A11.7 11.7 0 0 0 12 .6Z"/></svg><span>GitHub</span></a>
+   <details class="menu" name="nav"><summary aria-label="菜单"><svg aria-hidden="true" class="ico i-menu" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 8h18M3 16h18"/></svg><svg aria-hidden="true" class="ico i-cross" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 5l14 14M19 5 5 19"/></svg></summary><div><a href="../../../index.html#tour">功能</a><a href="../../../index.html#start">快速上手</a><a href="start.html">使用指南</a><a href="../../../index.html#faq">常见问题</a></div></details>
+  </div>
+ </nav>
+</header>
+<main class="frame readgrid" id="main"><aside class="leftdoc"><nav aria-label="指南目录" class="toc"><h3>第一次用</h3><a aria-current="page" class="sel" href="demo.html">手机离线体验</a><a href="download.html">安装与更新</a><a href="start.html">第一次连接</a><h3>日常使用</h3><a href="agents.html">对话与智能体</a><a href="remote.html">远程连接</a><a href="privacy.html">数据与权限</a><h3>帮助</h3><a href="help.html">常见问题</a><a href="../../SECURITY.html">安全反馈</a></nav></aside><details class="drawer"><summary><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M3 4q4-2 9 1 5-3 9-1v15q-5-2-9 1-4-3-9-1zM12 5v15"></path></svg><span>指南目录</span><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"></path></svg></summary><div><nav aria-label="指南目录" class="toc"><h3>第一次用</h3><a aria-current="page" class="sel" href="demo.html">手机离线体验</a><a href="download.html">安装与更新</a><a href="start.html">第一次连接</a><h3>日常使用</h3><a href="agents.html">对话与智能体</a><a href="remote.html">远程连接</a><a href="privacy.html">数据与权限</a><h3>帮助</h3><a href="help.html">常见问题</a><a href="../../SECURITY.html">安全反馈</a></nav><nav aria-label="这一页" class="indexnav"><h3>这一页</h3><a href="#open">进入示例</a><a href="#find">找到对话</a><a href="#review">试一次审批</a><a href="#write">写回复和退出</a></nav></div></details><article class="prose bodycopy"><div class="crumb"><a href="../../../index.html">Filo</a><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"></path></svg>使用指南<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"></path></svg><b>手机离线体验</b></div><h1>只有手机也能试</h1>
 <p class="lede">打开 Filo 的离线示例，看看「沿岸影展」的开场短片改得怎么样了。里面的对话和文件都是虚构的。你可以点按钮、试审批、写回复，电脑和模型都收不到消息。</p>
 <h2 id="open">1　进入离线示例</h2>
-<p>有安卓预览版就够了。打开 Filo，在「连接你的电脑」右上角点 <strong>离线示例</strong>。如果已经配对，从首页「… → 设置 → 离线示例」进去，保留原配对。</p>
+<p>打开 Filo，在「连接你的电脑」右上角点 <strong>离线示例</strong>。如果已经配对，从首页「… → 设置 → 离线示例」进去，保留原配对。</p>
 <figure class="figure phone art-offline"><a aria-label="打开大图，欢迎页右上角的「离线示例」。" class="snap zoom zoom-offline" href="../../assets/offline.png" rel="noopener" target="_blank"><img alt="欢迎页右上角的「离线示例」。" decoding="async" height="222" loading="lazy" src="../../assets/offline.png" width="720"/></a></figure>
 <h2 id="find">2　看看谁在等你</h2>
 <p>在「全部」或「Codex」里，点 <strong>准备影展开场短片</strong>。右边的「3 项待审批」表示这条对话有 3 个请求。换成「… → 需要关注」，同一条对话只占一行。</p>
@@ -34,6 +55,9 @@
 <figure class="figure phone art-ready"><a aria-label="打开大图，本地示例的草稿与右上方「退出示例」。" class="snap zoom zoom-ready" href="../../assets/ready.png" rel="noopener" target="_blank"><img alt="本地示例的草稿与右上方「退出示例」。" decoding="async" height="276" loading="lazy" src="../../assets/ready.png" width="1056"/></a><figcaption>试发前，看一眼输入框上方的「本机示例」。</figcaption></figure>
 <p>点输入框上方的 <strong>退出示例</strong>，或回示例列表按系统返回。回到原连接或「连接你的电脑」，就可以试自己的对话了。</p>
 <p class="minilinks"><a href="start.html">连接 Windows 电脑</a><a href="agents.html">手机还能做什么</a></p>
-<div class="nextdoc"><a href="start.html"><span>继续阅读</span>第一次连接<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a href="#main">回到顶部 ↑</a></div></article><aside class="rightdoc"><nav class="indexnav" aria-label="这一页"><h3>这一页</h3><a href="#open">进入示例</a><a href="#find">找到对话</a><a href="#review">试一次审批</a><a href="#write">写回复和退出</a></nav></aside></main>
-<footer class="foot frame"><div class="byline"><img width="25" height="25" src="../../assets/filo.png" alt=""><b>Filo</b> by Weirshaw</div><div class="footlinks"><a href="start.html">使用指南</a><a href="../../README.html">README</a><a href="privacy.html">数据与权限</a><a href="help.html">常见问题</a><a href="../../SECURITY.html">安全反馈</a></div></footer>
+<div class="nextdoc"><a href="start.html"><span>继续阅读</span>第一次连接<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg></a><a href="#main">回到顶部 ↑</a></div></article><aside class="rightdoc"><nav aria-label="这一页" class="indexnav"><h3>这一页</h3><a href="#open">进入示例</a><a href="#find">找到对话</a><a href="#review">试一次审批</a><a href="#write">写回复和退出</a></nav></aside></main>
+<footer class="foot frame">
+  <div class="byline"><a href="../../../index.html"><img width="28" height="28" src="../../assets/filo.png" alt="">Filo</a> by <a href="https://github.com/Weirshaw">Weirshaw</a></div>
+  <div class="footlinks"><a href="start.html">连接电脑</a><a href="agents.html">使用指南</a><a href="privacy.html">数据与权限</a><a href="help.html">排查问题</a><a href="../../SECURITY.html">安全反馈</a><a href="https://github.com/Weirshaw/Filo">GitHub</a></div>
+</footer>
 </body></html>

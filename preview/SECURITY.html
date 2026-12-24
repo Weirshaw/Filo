@@ -4,20 +4,44 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="请勿在公开 Issue、讨论或评论中披露漏洞细节。 如果怀疑手机丢失、配对泄露或越权，先在每台电脑的「配对设备」移除相关设备。另行检查 Tailscale 节点和智能体活动。如何撤销">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; font-src 'none'; object-src 'none'; script-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; font-src 'self' file:; object-src 'none'; script-src 'none'; form-action 'none'; base-uri 'none'">
 <title>Filo · 安全反馈</title>
-<link rel="alternate" hreflang="zh-CN" href="SECURITY.html"><link rel="alternate" hreflang="en" href="SECURITY.en.html">
-<link rel="icon" type="image/png" href="./assets/filo.png">
-<link rel="stylesheet" href="./style.css">
+<meta name="description" content="请勿在公开 Issue、讨论或评论中披露漏洞细节。 如果怀疑手机丢失、配对泄露或越权，先在每台电脑的「配对设备」移除相关设备。另行检查 Tailscale 节点和智能体活动。 如何撤销">
+<link rel="canonical" href="https://weirshaw.github.io/Filo/preview/SECURITY.html">
+<link rel="alternate" hreflang="zh-CN" href="SECURITY.html">
+<link rel="alternate" hreflang="en" href="SECURITY.en.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Filo">
+<meta property="og:title" content="Filo · 安全反馈">
+<meta property="og:description" content="请勿在公开 Issue、讨论或评论中披露漏洞细节。 如果怀疑手机丢失、配对泄露或越权，先在每台电脑的「配对设备」移除相关设备。另行检查 Tailscale 节点和智能体活动。 如何撤销">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://weirshaw.github.io/Filo/preview/SECURITY.html">
+<meta property="og:image" content="https://weirshaw.github.io/Filo/preview/assets/filo-zh.png">
+<meta property="og:image:alt" content="Filo 在安卓手机上接续电脑里的对话">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/filo.png">
+<link rel="stylesheet" href="style.css?v=399500c165">
 </head>
 <body class="guide reader page-security">
-<a href="#main" class="skip">跳到正文</a>
-<header class="masthead"><nav class="nav frame" aria-label="主菜单"><a href="../index.html" class="word"><img width="39" height="39" src="assets/filo.png" alt="">Filo</a><div class="navlinks"><a href="../index.html" class="nav0">产品主页</a><a href="docs/zh-CN/start.html" class="nav1">使用指南</a><a href="README.html" class="nav2">README</a><a href="docs/zh-CN/help.html" class="nav3">常见问题</a></div><a href="SECURITY.en.html" class="lang" hreflang="en"><svg class="actionicon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.6"/><path d="M2.5 12h19M12 2.4c-5.9 6-5.9 13.2 0 19.2 5.9-6 5.9-13.2 0-19.2Z"/></svg>English</a></nav></header>
-<main id="main" class="frame readgrid"><aside class="leftdoc"><nav class="toc" aria-label="指南目录"><h3>第一次用</h3><a href="docs/zh-CN/demo.html">手机离线体验</a><a href="docs/zh-CN/download.html">安装与更新</a><a href="docs/zh-CN/start.html">第一次连接</a><h3>日常使用</h3><a href="docs/zh-CN/agents.html">对话与智能体</a><a href="docs/zh-CN/remote.html">远程连接</a><a href="docs/zh-CN/privacy.html">数据与权限</a><h3>帮助</h3><a href="docs/zh-CN/help.html">常见问题</a><a href="SECURITY.html" class="sel" aria-current="page">安全反馈</a></nav></aside><details class="drawer"><summary><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4q4-2 9 1 5-3 9-1v15q-5-2-9 1-4-3-9-1zM12 5v15"/></svg><span>指南目录</span><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div><nav class="toc" aria-label="指南目录"><h3>第一次用</h3><a href="docs/zh-CN/demo.html">手机离线体验</a><a href="docs/zh-CN/download.html">安装与更新</a><a href="docs/zh-CN/start.html">第一次连接</a><h3>日常使用</h3><a href="docs/zh-CN/agents.html">对话与智能体</a><a href="docs/zh-CN/remote.html">远程连接</a><a href="docs/zh-CN/privacy.html">数据与权限</a><h3>帮助</h3><a href="docs/zh-CN/help.html">常见问题</a><a href="SECURITY.html" class="sel" aria-current="page">安全反馈</a></nav></div></details><article class="prose bodycopy"><div class="crumb"><a href="../index.html">Filo</a><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>使用指南<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><b>安全反馈</b></div><h1>安全反馈</h1>
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+ <nav class="nav frame" aria-label="页面导航">
+  <a href="../index.html" class="word"><img width="36" height="36" src="assets/filo.png" alt="">Filo</a>
+  <div class="navlinks"><a href="../index.html#tour">功能</a><a href="../index.html#start">快速上手</a><a href="docs/zh-CN/start.html">使用指南</a><a href="../index.html#faq">常见问题</a></div>
+  <div class="utils">
+   <a class="lang" href="SECURITY.en.html" hreflang="en" lang="en"><svg aria-hidden="true" class="ico i-globe" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2.4 12h19.2M12 2.4Q3.7 12 12 21.6T12 2.4ZM21.6 12A9.6 9.6 0 1 1 2.4 12a9.6 9.6 0 1 1 19.2 0Z"/></svg>English</a>
+   <a class="source" aria-label="Filo · GitHub" href="https://github.com/Weirshaw/Filo"><svg aria-hidden="true" class="ico github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.26.8-.56v-2.2c-3.7.81-4.47-1.58-4.47-1.58-.6-1.5-1.46-1.9-1.46-1.9-1.19-.81.1-.8.1-.8 1.31.09 2.01 1.36 2.01 1.36 1.16 2.01 3.06 1.43 3.81 1.09.11-.84.45-1.42.84-1.75-2.94-.33-6.03-1.46-6.03-6.49 0-1.44.52-2.6 1.36-3.53-.13-.33-.59-1.67.13-3.46 0 0 1.11-.35 3.63 1.35a12.9 12.9 0 0 1 6.61 0c2.53-1.7 3.63-1.35 3.63-1.35.72 1.79.26 3.13.13 3.46a5.08 5.08 0 0 1 1.36 3.53c0 5.05-3.1 6.16-6.05 6.49.47.41.9 1.2.9 2.45v3.33c0 .32.21.67.82.56A11.7 11.7 0 0 0 12 .6Z"/></svg><span>GitHub</span></a>
+   <details class="menu" name="nav"><summary aria-label="菜单"><svg aria-hidden="true" class="ico i-menu" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 8h18M3 16h18"/></svg><svg aria-hidden="true" class="ico i-cross" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 5l14 14M19 5 5 19"/></svg></summary><div><a href="../index.html#tour">功能</a><a href="../index.html#start">快速上手</a><a href="docs/zh-CN/start.html">使用指南</a><a href="../index.html#faq">常见问题</a></div></details>
+  </div>
+ </nav>
+</header>
+<main class="frame readgrid" id="main"><aside class="leftdoc"><nav aria-label="指南目录" class="toc"><h3>第一次用</h3><a href="docs/zh-CN/demo.html">手机离线体验</a><a href="docs/zh-CN/download.html">安装与更新</a><a href="docs/zh-CN/start.html">第一次连接</a><h3>日常使用</h3><a href="docs/zh-CN/agents.html">对话与智能体</a><a href="docs/zh-CN/remote.html">远程连接</a><a href="docs/zh-CN/privacy.html">数据与权限</a><h3>帮助</h3><a href="docs/zh-CN/help.html">常见问题</a><a aria-current="page" class="sel" href="SECURITY.html">安全反馈</a></nav></aside><details class="drawer"><summary><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M3 4q4-2 9 1 5-3 9-1v15q-5-2-9 1-4-3-9-1zM12 5v15"></path></svg><span>指南目录</span><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"></path></svg></summary><div><nav aria-label="指南目录" class="toc"><h3>第一次用</h3><a href="docs/zh-CN/demo.html">手机离线体验</a><a href="docs/zh-CN/download.html">安装与更新</a><a href="docs/zh-CN/start.html">第一次连接</a><h3>日常使用</h3><a href="docs/zh-CN/agents.html">对话与智能体</a><a href="docs/zh-CN/remote.html">远程连接</a><a href="docs/zh-CN/privacy.html">数据与权限</a><h3>帮助</h3><a href="docs/zh-CN/help.html">常见问题</a><a aria-current="page" class="sel" href="SECURITY.html">安全反馈</a></nav></div></details><article class="prose bodycopy"><div class="crumb"><a href="../index.html">Filo</a><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"></path></svg>使用指南<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"></path></svg><b>安全反馈</b></div><h1>安全反馈</h1>
 <p class="lede"><strong>请勿在公开 Issue、讨论或评论中披露漏洞细节。</strong> 如果怀疑手机丢失、配对泄露或越权，先在每台电脑的「配对设备」移除相关设备。另行检查 Tailscale 节点和智能体活动。<a href="docs/zh-CN/privacy.html#revoke">如何撤销</a></p>
-<p>在仓库的 <strong>Security</strong> 页面查找 <strong>Report a vulnerability</strong>。仅在该入口已启用时使用。没有入口时，请私下联系提供预览包的人，或只公开询问私密联络方式，暂不提供问题细节。</p>
-<p>私下说明双端版本、可能影响的权限、前置条件，以及使用虚构数据在自己设备上复现的最少步骤。不要发送凭据、真实聊天记录、二维码、私网链接、完整日志或未脱敏的文件。请勿测试未获授权的设备或账户。</p>
-<div class="nextdoc"><a href="docs/zh-CN/privacy.html"><span>继续阅读</span>数据与权限<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a href="#main">回到顶部 ↑</a></div></article><aside class="rightdoc"></aside></main>
-<footer class="foot frame"><div class="byline"><img width="25" height="25" src="assets/filo.png" alt=""><b>Filo</b> by Weirshaw</div><div class="footlinks"><a href="docs/zh-CN/start.html">使用指南</a><a href="README.html">README</a><a href="docs/zh-CN/privacy.html">数据与权限</a><a href="docs/zh-CN/help.html">常见问题</a></div></footer>
+<p>在仓库的 <strong>Security</strong> 页面查找 <strong>Report a vulnerability</strong>。仅在该入口已启用时使用。没有入口时，请私下联系提供安装文件的人，或只公开询问私密联络方式，暂不提供问题细节。</p>
+<p>私下说明双端版本、可能影响的权限、前置条件，以及使用虚构数据在自己设备上复现问题的步骤。不要发送凭据、真实聊天记录、二维码、私网链接、完整日志或未脱敏的文件。请勿测试未获授权的设备或账户。</p>
+<div class="nextdoc"><a href="docs/zh-CN/privacy.html"><span>继续阅读</span>数据与权限<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg></a><a href="#main">回到顶部 ↑</a></div></article><aside class="rightdoc"></aside></main>
+<footer class="foot frame">
+  <div class="byline"><a href="../index.html"><img width="28" height="28" src="assets/filo.png" alt="">Filo</a> by <a href="https://github.com/Weirshaw">Weirshaw</a></div>
+  <div class="footlinks"><a href="docs/zh-CN/start.html">连接电脑</a><a href="docs/zh-CN/agents.html">使用指南</a><a href="docs/zh-CN/privacy.html">数据与权限</a><a href="docs/zh-CN/help.html">排查问题</a><a href="SECURITY.html">安全反馈</a><a href="https://github.com/Weirshaw/Filo">GitHub</a></div>
+</footer>
 </body></html>

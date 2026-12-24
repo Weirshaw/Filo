@@ -4,23 +4,43 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="在家用同一网络，直接扫码配对就好。手机换成流量、热点或外面的 Wi-Fi，要用「远程连接」。先趁两台设备都在手边试一次。">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; font-src 'none'; object-src 'none'; script-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; font-src 'self' file:; object-src 'none'; script-src 'none'; form-action 'none'; base-uri 'none'">
 <title>Filo · 出门后也能接着看</title>
-<link rel="alternate" hreflang="zh-CN" href="remote.html"><link rel="alternate" hreflang="en" href="../en/remote.html">
+<meta name="description" content="在家用同一网络，直接 扫码配对 就好。手机换成流量、热点或外面的 Wi-Fi，要用「远程连接」。先趁两台设备都在手边试一次。">
+<link rel="canonical" href="https://weirshaw.github.io/Filo/preview/docs/zh-CN/remote.html">
+<link rel="alternate" hreflang="zh-CN" href="remote.html">
+<link rel="alternate" hreflang="en" href="../en/remote.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Filo">
+<meta property="og:title" content="Filo · 出门后也能接着看">
+<meta property="og:description" content="在家用同一网络，直接 扫码配对 就好。手机换成流量、热点或外面的 Wi-Fi，要用「远程连接」。先趁两台设备都在手边试一次。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://weirshaw.github.io/Filo/preview/docs/zh-CN/remote.html">
+<meta property="og:image" content="https://weirshaw.github.io/Filo/preview/assets/filo-zh.png">
+<meta property="og:image:alt" content="Filo 在安卓手机上接续电脑里的对话">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="../../assets/filo.png">
-<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../style.css?v=399500c165">
 </head>
 <body class="guide reader page-remote">
-<a href="#main" class="skip">跳到正文</a>
-<header class="masthead"><nav class="nav frame" aria-label="主菜单"><a href="../../../index.html" class="word"><img width="39" height="39" src="../../assets/filo.png" alt="">Filo</a><div class="navlinks"><a href="../../../index.html" class="nav0">产品主页</a><a href="start.html" class="nav1">使用指南</a><a href="../../README.html" class="nav2">README</a><a href="help.html" class="nav3">常见问题</a></div><a href="../en/remote.html" class="lang" hreflang="en"><svg class="actionicon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.6"/><path d="M2.5 12h19M12 2.4c-5.9 6-5.9 13.2 0 19.2 5.9-6 5.9-13.2 0-19.2Z"/></svg>English</a></nav></header>
-<main id="main" class="frame readgrid"><aside class="leftdoc"><nav class="toc" aria-label="指南目录"><h3>第一次用</h3><a href="demo.html">手机离线体验</a><a href="download.html">安装与更新</a><a href="start.html">第一次连接</a><h3>日常使用</h3><a href="agents.html">对话与智能体</a><a href="remote.html" class="sel" aria-current="page">远程连接</a><a href="privacy.html">数据与权限</a><h3>帮助</h3><a href="help.html">常见问题</a><a href="../../SECURITY.html">安全反馈</a></nav></aside><details class="drawer"><summary><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4q4-2 9 1 5-3 9-1v15q-5-2-9 1-4-3-9-1zM12 5v15"/></svg><span>指南目录</span><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div><nav class="toc" aria-label="指南目录"><h3>第一次用</h3><a href="demo.html">手机离线体验</a><a href="download.html">安装与更新</a><a href="start.html">第一次连接</a><h3>日常使用</h3><a href="agents.html">对话与智能体</a><a href="remote.html" class="sel" aria-current="page">远程连接</a><a href="privacy.html">数据与权限</a><h3>帮助</h3><a href="help.html">常见问题</a><a href="../../SECURITY.html">安全反馈</a></nav><nav class="indexnav" aria-label="这一页"><h3>这一页</h3><a href="#pc">登录 Tailscale</a><a href="#code">电脑出码</a><a href="#join">手机授权</a><a href="#test">切网确认</a><a href="#return">下次连接</a></nav></div></details><article class="prose bodycopy"><div class="crumb"><a href="../../../index.html">Filo</a><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>使用指南<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><b>远程连接</b></div><h1>出门后也能接着看</h1>
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+ <nav class="nav frame" aria-label="页面导航">
+  <a href="../../../index.html" class="word"><img width="36" height="36" src="../../assets/filo.png" alt="">Filo</a>
+  <div class="navlinks"><a href="../../../index.html#tour">功能</a><a href="../../../index.html#start">快速上手</a><a href="start.html">使用指南</a><a href="../../../index.html#faq">常见问题</a></div>
+  <div class="utils">
+   <a class="lang" href="../en/remote.html" hreflang="en" lang="en"><svg aria-hidden="true" class="ico i-globe" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2.4 12h19.2M12 2.4Q3.7 12 12 21.6T12 2.4ZM21.6 12A9.6 9.6 0 1 1 2.4 12a9.6 9.6 0 1 1 19.2 0Z"/></svg>English</a>
+   <a class="source" aria-label="Filo · GitHub" href="https://github.com/Weirshaw/Filo"><svg aria-hidden="true" class="ico github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.26.8-.56v-2.2c-3.7.81-4.47-1.58-4.47-1.58-.6-1.5-1.46-1.9-1.46-1.9-1.19-.81.1-.8.1-.8 1.31.09 2.01 1.36 2.01 1.36 1.16 2.01 3.06 1.43 3.81 1.09.11-.84.45-1.42.84-1.75-2.94-.33-6.03-1.46-6.03-6.49 0-1.44.52-2.6 1.36-3.53-.13-.33-.59-1.67.13-3.46 0 0 1.11-.35 3.63 1.35a12.9 12.9 0 0 1 6.61 0c2.53-1.7 3.63-1.35 3.63-1.35.72 1.79.26 3.13.13 3.46a5.08 5.08 0 0 1 1.36 3.53c0 5.05-3.1 6.16-6.05 6.49.47.41.9 1.2.9 2.45v3.33c0 .32.21.67.82.56A11.7 11.7 0 0 0 12 .6Z"/></svg><span>GitHub</span></a>
+   <details class="menu" name="nav"><summary aria-label="菜单"><svg aria-hidden="true" class="ico i-menu" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 8h18M3 16h18"/></svg><svg aria-hidden="true" class="ico i-cross" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 5l14 14M19 5 5 19"/></svg></summary><div><a href="../../../index.html#tour">功能</a><a href="../../../index.html#start">快速上手</a><a href="start.html">使用指南</a><a href="../../../index.html#faq">常见问题</a></div></details>
+  </div>
+ </nav>
+</header>
+<main class="frame readgrid" id="main"><aside class="leftdoc"><nav aria-label="指南目录" class="toc"><h3>第一次用</h3><a href="demo.html">手机离线体验</a><a href="download.html">安装与更新</a><a href="start.html">第一次连接</a><h3>日常使用</h3><a href="agents.html">对话与智能体</a><a aria-current="page" class="sel" href="remote.html">远程连接</a><a href="privacy.html">数据与权限</a><h3>帮助</h3><a href="help.html">常见问题</a><a href="../../SECURITY.html">安全反馈</a></nav></aside><details class="drawer"><summary><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M3 4q4-2 9 1 5-3 9-1v15q-5-2-9 1-4-3-9-1zM12 5v15"></path></svg><span>指南目录</span><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"></path></svg></summary><div><nav aria-label="指南目录" class="toc"><h3>第一次用</h3><a href="demo.html">手机离线体验</a><a href="download.html">安装与更新</a><a href="start.html">第一次连接</a><h3>日常使用</h3><a href="agents.html">对话与智能体</a><a aria-current="page" class="sel" href="remote.html">远程连接</a><a href="privacy.html">数据与权限</a><h3>帮助</h3><a href="help.html">常见问题</a><a href="../../SECURITY.html">安全反馈</a></nav><nav aria-label="这一页" class="indexnav"><h3>这一页</h3><a href="#pc">登录 Tailscale</a><a href="#code">电脑出码</a><a href="#join">手机授权</a><a href="#test">切网确认</a><a href="#return">下次连接</a></nav></div></details><article class="prose bodycopy"><div class="crumb"><a href="../../../index.html">Filo</a><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"></path></svg>使用指南<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"></path></svg><b>远程连接</b></div><h1>出门后也能接着看</h1>
 <p class="lede">在家用同一网络，直接<a href="start.html#access">扫码配对</a>就好。手机换成流量、热点或外面的 Wi-Fi，要用「远程连接」。先趁两台设备都在手边试一次。</p>
 <p><strong>同网和远程是两份配对，各占一个位置。</strong> 切换电脑的连接模式会影响原来的连接。先核对正在发送、新建和审批的结果，保存重要草稿。</p>
 <h2 id="pc">1　电脑加入 Tailscale</h2>
 <p>在 Windows <a href="https://tailscale.com/download/windows">安装 Tailscale</a>，登录有权使用的私网。打开 Filo，选 <strong>远程连接</strong>。若还提示登录，在 Tailscale 中确认已连接，再回 Filo 按 F5 刷新。</p>
 <figure class="figure pc art-remote"><a aria-label="打开大图，电脑远程连接已选中，顶部提示登录 Tailscale。" class="snap zoom zoom-remote" href="../../assets/remote.png" rel="noopener" target="_blank"><img alt="电脑远程连接已选中，顶部提示登录 Tailscale。" decoding="async" height="736" loading="lazy" src="../../assets/remote.png" width="1765"/></a><figcaption>看到「登录电脑上的 Tailscale」时，先在电脑完成登录。手机一般不用另装 Tailscale。</figcaption></figure>
-
 <h2 id="code">2　电脑给手机出远程码</h2>
 <p>「远程连接」选中后，点 <strong>连接手机</strong>。只选要共享的智能体和对话。先只看时，取消续聊与审批，其他权限保持关闭。<a href="start.html#access">查看权限核对图</a></p>
 <figure class="figure pc art-remote-ready"><a aria-label="打开大图，远程连接就绪后，右上出现「连接手机」。" class="snap zoom zoom-remote-ready" href="../../assets/remote-ready.png" rel="noopener" target="_blank"><img alt="远程连接就绪后，右上出现「连接手机」。" decoding="async" height="707" loading="lazy" src="../../assets/remote-ready.png" width="1765"/></a><figcaption>右上角出现「连接手机」，就可以出码了。</figcaption></figure>
@@ -44,6 +64,9 @@
 <p><strong>重启后为什么只剩阅读？</strong> 退出 Windows 端会结束本次 Antigravity 共享和续聊。若已明确保存自动连接，下次可恢复选中对话的只读共享。其他情况需要重新选择对话。要发消息，再按<a href="agents.html#ag">组件和设备授权步骤</a>开启续聊。保持现有连接时可将 Filo 收起到托盘。</p>
 <p>私网可能使用加密中继。Tailscale 的服务、计划和组织策略单独适用，Personal 仅适用于符合条件的非商业使用。<a href="https://tailscale.com/terms">服务条款</a> · <a href="https://tailscale.com/pricing">计划</a> · <a href="https://tailscale.com/privacy-policy">隐私政策</a></p>
 <p class="minilinks"><a href="help.html">连不上电脑</a><a href="privacy.html#revoke">移除设备</a></p>
-<div class="nextdoc"><a href="help.html"><span>继续阅读</span>常见问题<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a href="#main">回到顶部 ↑</a></div></article><aside class="rightdoc"><nav class="indexnav" aria-label="这一页"><h3>这一页</h3><a href="#pc">登录 Tailscale</a><a href="#code">电脑出码</a><a href="#join">手机授权</a><a href="#test">切网确认</a><a href="#return">下次连接</a></nav></aside></main>
-<footer class="foot frame"><div class="byline"><img width="25" height="25" src="../../assets/filo.png" alt=""><b>Filo</b> by Weirshaw</div><div class="footlinks"><a href="start.html">使用指南</a><a href="../../README.html">README</a><a href="privacy.html">数据与权限</a><a href="help.html">常见问题</a><a href="../../SECURITY.html">安全反馈</a></div></footer>
+<div class="nextdoc"><a href="help.html"><span>继续阅读</span>常见问题<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg></a><a href="#main">回到顶部 ↑</a></div></article><aside class="rightdoc"><nav aria-label="这一页" class="indexnav"><h3>这一页</h3><a href="#pc">登录 Tailscale</a><a href="#code">电脑出码</a><a href="#join">手机授权</a><a href="#test">切网确认</a><a href="#return">下次连接</a></nav></aside></main>
+<footer class="foot frame">
+  <div class="byline"><a href="../../../index.html"><img width="28" height="28" src="../../assets/filo.png" alt="">Filo</a> by <a href="https://github.com/Weirshaw">Weirshaw</a></div>
+  <div class="footlinks"><a href="start.html">连接电脑</a><a href="agents.html">使用指南</a><a href="privacy.html">数据与权限</a><a href="help.html">排查问题</a><a href="../../SECURITY.html">安全反馈</a><a href="https://github.com/Weirshaw/Filo">GitHub</a></div>
+</footer>
 </body></html>
