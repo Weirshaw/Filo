@@ -21,7 +21,7 @@
 <meta content="Filo on Android showing a conversation from Windows" property="og:image:alt"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <link href="assets/filo.png" rel="icon" type="image/png"/>
-<link href="style.css?v=bfd132a94b" rel="stylesheet"/>
+<link href="style.css?v=e03c769fd7" rel="stylesheet"/>
 </head>
 <body class="reader readme page-readme">
 <a class="skip" href="#main">Skip to content</a>
@@ -48,12 +48,13 @@
 <p class="lede"><strong>Start a conversation with Codex or Google Antigravity on Windows. Pick it up on Android with Filo.</strong></p>
 <p>You ask Codex to run the tests before you leave your desk. On the way home, you check your phone and see two failures. Just reply, “Fix those two first.” The error messages are already in the thread.</p>
 <h2 id="start">Quick start</h2>
-<p>Sign in to Codex or Google Antigravity on your Windows PC. <a href="docs/en/download.html">Install Filo</a> on both devices and connect them to the same trusted network.</p>
+<p>Sign in to Codex or Google Antigravity on Windows. <a href="docs/en/download.html">Install Filo</a> on your PC and Android phone and connect them to the same trusted network.</p>
 <ol>
-<li><strong>Choose a thread on your PC.</strong> Open <code>Pocket.exe</code> to start Filo. If you use Antigravity, first choose what to share under <strong>Agents</strong>. From <strong>Overview</strong>, select <strong>Same network → Connect phone</strong>. Pick your agent and choose one conversation under <strong>Selected threads</strong>.</li>
-<li><strong>Choose what your phone can do.</strong> Turn on <strong>Allow replies</strong> to keep chatting. For Antigravity, <a href="docs/en/agents.html#ag">enable the connector</a> too. For read-only access, clear replies and approvals and leave the other permissions off. Review your choices and generate the QR code.</li>
-<li><strong>Scan the code.</strong> In Filo on Android, tap <strong>Scan to connect</strong>. Confirm only if all eight fingerprint characters match. Open the thread on your phone. If the latest reply matches the one on your PC, you’re connected.</li>
+<li><strong>Open Filo on Windows.</strong> Run <code>Pocket.exe</code> and choose <strong>Same network → Connect phone</strong>.</li>
+<li><strong>Review access and generate a code.</strong> Both agents start with <strong>All shared</strong>, so you can read existing and future conversations. <strong>Allow replies</strong> and <strong>Allow approvals</strong> are checked.</li>
+<li><strong>Scan and pick up a conversation.</strong> Tap <strong>Scan to connect</strong> on your phone. Confirm only if all eight fingerprint characters match. Before replying in Antigravity, <a href="docs/en/agents.html#ag">enable the Pocket connector</a> on your PC.</li>
 </ol>
+<p>You decide on each request. Want to share just a few threads? Open <strong>Paired devices → Access</strong> on Windows. No need to pair again.</p>
 <p class="navrow links2"><a href="docs/en/start.html">Illustrated setup guide</a><a href="docs/en/demo.html">Just have your phone? Try the offline demo</a></p>
 <h2 id="support">What you can do on your phone</h2>
 <p>Looking for a file in a long thread? Tap the folder in the top right and choose <strong>Outputs</strong> to jump to the reply that includes it. To revisit a question, choose <strong>Quick recap</strong>. Tool activity stays collapsed until you want the details.</p>
@@ -68,17 +69,17 @@
 <tbody>
 <tr>
 <td>Continue a thread</td>
-<td data-col="Codex">Turn on <strong>Allow replies</strong> for this phone</td>
-<td data-col="Google Antigravity">Enable the Pocket connector and allow text replies for both the shared threads and this phone</td>
+<td data-col="Codex">On by default</td>
+<td data-col="Google Antigravity">Text replies are on by default and need the Pocket connector running</td>
 </tr>
 <tr>
 <td>Review requests</td>
-<td data-col="Codex">With approvals enabled, review eligible commands and file changes that Filo receives</td>
-<td data-col="Google Antigravity">Review on your PC</td>
+<td data-col="Codex">Decide on each eligible command or file change that Filo receives</td>
+<td data-col="Google Antigravity">Review in Antigravity. Its connector can’t pass a decision back from Filo</td>
 </tr>
 <tr>
 <td>Check results</td>
-<td data-col="Codex">Download access lets you preview supported images or save files. Git changes require project access and a separate permission</td>
+<td data-col="Codex">Grant download access to preview supported images or save files. Git diffs require project access and Git permission</td>
 <td data-col="Google Antigravity">Read replies on your phone and open files on your PC</td>
 </tr>
 <tr>
@@ -91,7 +92,7 @@
 <p class="navrow links2"><a href="docs/en/agents.html">Compare features and permissions</a><a href="docs/en/privacy.html">How Filo handles your data</a></p>
 <h2 id="away">Before you head out</h2>
 <p>On the same network, your phone connects directly to your PC. To use cellular data or another Wi-Fi network, pair separately over Tailscale. Leave your PC awake and online with Filo running in the system tray. Filo will try to reconnect the next time you open it on your phone.</p>
-<p class="navrow links2"><a href="docs/en/remote.html">Set up remote access</a><a href="docs/en/help.html">Troubleshoot a connection</a></p>
+<p class="navrow links2"><a href="docs/en/remote.html">Set up remote access</a><a href="docs/en/help.html#pair">Troubleshoot a connection</a></p>
 </article></main>
 <footer class="foot frame">
 <div class="byline"><a href="../index.en.html"><img alt="" height="28" src="assets/filo.png" width="28"/>Filo</a> by <a href="https://github.com/Weirshaw">Weirshaw</a></div>

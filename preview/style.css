@@ -1,6 +1,6 @@
 /* Filo | type, navigation and shared elements */
 @font-face{font-family:Outfit;src:url(face/filo-latin.woff2) format("woff2");font-style:normal;font-weight:100 900;font-display:swap}
-@font-face{font-family:"Noto Sans SC";src:url(face/filo-zh.woff2?v=97aeadaef8) format("woff2");font-style:normal;font-weight:100 900;font-display:swap;unicode-range:U+3000-30ff,U+3400-9fff,U+ff00-ffef}
+@font-face{font-family:"Noto Sans SC";src:url(face/filo-zh.woff2?v=d80fbc4170) format("woff2");font-style:normal;font-weight:100 900;font-display:swap;unicode-range:U+3000-30ff,U+3400-9fff,U+ff00-ffef}
 :root{
  color-scheme:light dark;
  --base:#fff;--ink:#121311;--text:#363733;--muted:#565952;--soft:#646760;
@@ -561,3 +561,8 @@ fieldset{border:none;min-inline-size:0;position:relative}
  .message .actions:lang(zh-CN){gap:13px}
  .message .actions .plain:lang(zh-CN){font-size:14px}
 }
+.product .textlink:not(.proceed .textlink){padding-inline-end:4px}
+.prose .art-defaults{--artwidth:558px}
+.prose .art-defaults .snap{background:white;border:none;overflow:visible;box-shadow:none;border-radius:13px}
+.shot-pair-active img{background:white;width:94%;height:auto;box-shadow:0 0 0 8px white,0 7px 19px 4px #15171112}
+@media(prefers-color-scheme:dark){.prose .art-defaults .snap{padding:8px}}

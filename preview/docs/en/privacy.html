@@ -1,50 +1,55 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; font-src 'self' file:; object-src 'none'; script-src 'none'; form-action 'none'; base-uri 'none'">
-<title>Filo · What does sharing a conversation expose?</title>
-<meta name="description" content="The agent continues working in its original project on the PC.">
-<link rel="canonical" href="https://weirshaw.github.io/Filo/preview/docs/en/privacy.html">
-<link rel="alternate" hreflang="zh-CN" href="../zh-CN/privacy.html">
-<link rel="alternate" hreflang="en" href="privacy.html">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Filo">
-<meta property="og:title" content="Filo · What does sharing a conversation expose?">
-<meta property="og:description" content="The agent continues working in its original project on the PC.">
-<meta property="og:locale" content="en_US">
-<meta property="og:url" content="https://weirshaw.github.io/Filo/preview/docs/en/privacy.html">
-<meta property="og:image" content="https://weirshaw.github.io/Filo/preview/assets/filo-en.png">
-<meta property="og:image:alt" content="Filo on Android showing a conversation from Windows">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="../../assets/filo.png">
-<link rel="stylesheet" href="../../style.css?v=399500c165">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="light dark" name="color-scheme"/>
+<meta content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; font-src 'self' file:; object-src 'none'; script-src 'none'; form-action 'none'; base-uri 'none'" http-equiv="Content-Security-Policy"/>
+<title>Filo · Data and permissions</title>
+<meta content="New pairings include all shared conversations from Codex and Antigravity, including earlier messages and new threads as they appear." name="description"/>
+<link href="https://weirshaw.github.io/Filo/preview/docs/en/privacy.html" rel="canonical"/>
+<link href="../zh-CN/privacy.html" hreflang="zh-CN" rel="alternate"/>
+<link href="privacy.html" hreflang="en" rel="alternate"/>
+<meta content="website" property="og:type"/>
+<meta content="Filo" property="og:site_name"/>
+<meta content="Filo · Data and permissions" property="og:title"/>
+<meta content="New pairings include all shared conversations from Codex and Antigravity, including earlier messages and new threads as they appear." property="og:description"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="https://weirshaw.github.io/Filo/preview/docs/en/privacy.html" property="og:url"/>
+<meta content="https://weirshaw.github.io/Filo/preview/assets/filo-en.png" property="og:image"/>
+<meta content="Filo on Android showing a conversation from Windows" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="../../assets/filo.png" rel="icon" type="image/png"/>
+<link href="../../style.css?v=e03c769fd7" rel="stylesheet"/>
 </head>
 <body class="guide reader page-privacy">
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
- <nav class="nav frame" aria-label="Main menu">
-  <a href="../../../index.en.html" class="word"><img width="36" height="36" src="../../assets/filo.png" alt="">Filo</a>
-  <div class="navlinks"><a href="../../../index.en.html#tour">Features</a><a href="../../../index.en.html#start">Quick start</a><a href="start.html">Guides</a><a href="../../../index.en.html#faq">FAQ</a></div>
-  <div class="utils">
-   <a class="lang" href="../zh-CN/privacy.html" hreflang="zh-CN" lang="en"><svg aria-hidden="true" class="ico i-globe" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2.4 12h19.2M12 2.4Q3.7 12 12 21.6T12 2.4ZM21.6 12A9.6 9.6 0 1 1 2.4 12a9.6 9.6 0 1 1 19.2 0Z"/></svg>Chinese</a>
-   <a class="source" aria-label="Filo · GitHub" href="https://github.com/Weirshaw/Filo/blob/main/README.en.md"><svg aria-hidden="true" class="ico github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.26.8-.56v-2.2c-3.7.81-4.47-1.58-4.47-1.58-.6-1.5-1.46-1.9-1.46-1.9-1.19-.81.1-.8.1-.8 1.31.09 2.01 1.36 2.01 1.36 1.16 2.01 3.06 1.43 3.81 1.09.11-.84.45-1.42.84-1.75-2.94-.33-6.03-1.46-6.03-6.49 0-1.44.52-2.6 1.36-3.53-.13-.33-.59-1.67.13-3.46 0 0 1.11-.35 3.63 1.35a12.9 12.9 0 0 1 6.61 0c2.53-1.7 3.63-1.35 3.63-1.35.72 1.79.26 3.13.13 3.46a5.08 5.08 0 0 1 1.36 3.53c0 5.05-3.1 6.16-6.05 6.49.47.41.9 1.2.9 2.45v3.33c0 .32.21.67.82.56A11.7 11.7 0 0 0 12 .6Z"/></svg><span>GitHub</span></a>
-   <details class="menu" name="nav"><summary aria-label="Menu"><svg aria-hidden="true" class="ico i-menu" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 8h18M3 16h18"/></svg><svg aria-hidden="true" class="ico i-cross" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 5l14 14M19 5 5 19"/></svg></summary><div><a href="../../../index.en.html#tour">Features</a><a href="../../../index.en.html#start">Quick start</a><a href="start.html">Guides</a><a href="../../../index.en.html#faq">FAQ</a></div></details>
-  </div>
- </nav>
+<nav aria-label="Main menu" class="nav frame">
+<a class="word" href="../../../index.en.html"><img alt="" height="36" src="../../assets/filo.png" width="36"/>Filo</a>
+<div class="navlinks"><a href="../../../index.en.html#tour">Features</a><a href="../../../index.en.html#start">Quick start</a><a href="start.html">Guides</a><a href="../../../index.en.html#faq">FAQ</a></div>
+<div class="utils">
+<a class="lang" href="../zh-CN/privacy.html" hreflang="zh-CN" lang="en"><svg aria-hidden="true" class="ico i-globe" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M2.4 12h19.2M12 2.4Q3.7 12 12 21.6T12 2.4ZM21.6 12A9.6 9.6 0 1 1 2.4 12a9.6 9.6 0 1 1 19.2 0Z"></path></svg>Chinese</a>
+<a aria-label="Filo · GitHub" class="source" href="https://github.com/Weirshaw/Filo/blob/main/README.en.md"><svg aria-hidden="true" class="ico github" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.26.8-.56v-2.2c-3.7.81-4.47-1.58-4.47-1.58-.6-1.5-1.46-1.9-1.46-1.9-1.19-.81.1-.8.1-.8 1.31.09 2.01 1.36 2.01 1.36 1.16 2.01 3.06 1.43 3.81 1.09.11-.84.45-1.42.84-1.75-2.94-.33-6.03-1.46-6.03-6.49 0-1.44.52-2.6 1.36-3.53-.13-.33-.59-1.67.13-3.46 0 0 1.11-.35 3.63 1.35a12.9 12.9 0 0 1 6.61 0c2.53-1.7 3.63-1.35 3.63-1.35.72 1.79.26 3.13.13 3.46a5.08 5.08 0 0 1 1.36 3.53c0 5.05-3.1 6.16-6.05 6.49.47.41.9 1.2.9 2.45v3.33c0 .32.21.67.82.56A11.7 11.7 0 0 0 12 .6Z"></path></svg><span>GitHub</span></a>
+<details class="menu" name="nav"><summary aria-label="Menu"><svg aria-hidden="true" class="ico i-menu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"></path></svg><svg aria-hidden="true" class="ico i-cross" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"></path></svg></summary><div><a href="../../../index.en.html#tour">Features</a><a href="../../../index.en.html#start">Quick start</a><a href="start.html">Guides</a><a href="../../../index.en.html#faq">FAQ</a></div></details>
+</div>
+</nav>
 </header>
-<main class="frame readgrid" id="main"><aside class="leftdoc"><nav aria-label="Guides" class="toc"><h3>Get started</h3><a href="demo.html">Offline demo</a><a href="download.html">Install and update</a><a href="start.html">Pair your PC</a><h3>Using Filo</h3><a href="agents.html">Threads and agents</a><a href="remote.html">Remote access</a><a aria-current="page" class="sel" href="privacy.html">Privacy and access</a><h3>Help</h3><a href="help.html">Troubleshooting</a><a href="../../SECURITY.en.html">Security reports</a></nav></aside><details class="drawer"><summary><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M3 4q4-2 9 1 5-3 9-1v15q-5-2-9 1-4-3-9-1zM12 5v15"></path></svg><span>Guides</span><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"></path></svg></summary><div><nav aria-label="Guides" class="toc"><h3>Get started</h3><a href="demo.html">Offline demo</a><a href="download.html">Install and update</a><a href="start.html">Pair your PC</a><h3>Using Filo</h3><a href="agents.html">Threads and agents</a><a href="remote.html">Remote access</a><a aria-current="page" class="sel" href="privacy.html">Privacy and access</a><h3>Help</h3><a href="help.html">Troubleshooting</a><a href="../../SECURITY.en.html">Security reports</a></nav><nav aria-label="On this page" class="indexnav"><h3>On this page</h3><a href="#scope">Sharing scope</a><a href="#data">Data flow</a><a href="#android">Android permissions</a><a href="#revoke">Revoke access</a></nav></div></details><article class="prose bodycopy"><div class="crumb"><a href="../../../index.en.html">Filo</a><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"></path></svg>Guides<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"></path></svg><b>Privacy and access</b></div><h1>What does sharing a conversation expose?</h1>
-<p class="lede">The agent continues working in its original project on the PC. Filo transfers authorized content to the phone so you can read it there. Read-only access can still reveal paths, commands, code or sensitive text already in the thread.</p>
+<main class="frame readgrid" id="main"><aside class="leftdoc"><nav aria-label="Guides" class="toc"><h3>Get started</h3><a href="demo.html">Offline demo</a><a href="download.html">Install and update</a><a href="start.html">Pair your PC</a><h3>Using Filo</h3><a href="agents.html">Threads and agents</a><a href="remote.html">Remote access</a><a aria-current="page" class="sel" href="privacy.html">Privacy and access</a><h3>Help</h3><a href="help.html">Troubleshooting</a><a href="../../SECURITY.en.html">Security reports</a></nav></aside><details class="drawer"><summary><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M3 4q4-2 9 1 5-3 9-1v15q-5-2-9 1-4-3-9-1zM12 5v15"></path></svg><span>Guides</span><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"></path></svg></summary><div><nav aria-label="Guides" class="toc"><h3>Get started</h3><a href="demo.html">Offline demo</a><a href="download.html">Install and update</a><a href="start.html">Pair your PC</a><h3>Using Filo</h3><a href="agents.html">Threads and agents</a><a href="remote.html">Remote access</a><a aria-current="page" class="sel" href="privacy.html">Privacy and access</a><h3>Help</h3><a href="help.html">Troubleshooting</a><a href="../../SECURITY.en.html">Security reports</a></nav><nav aria-label="On this page" class="indexnav"><h3>On this page</h3><a href="#scope">Device access</a><a href="#data">Data flow</a><a href="#android">Android permissions</a><a href="#revoke">Revoke access</a></nav></div></details><article class="prose bodycopy"><div class="crumb"><a href="../../../index.en.html">Filo</a><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"></path></svg>Guides<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"></path></svg><b>Privacy and access</b></div><h1>What can my phone see and do?</h1>
+<p class="lede">New pairings include <strong>all shared conversations</strong> from Codex and Antigravity, including earlier messages and new threads as they appear. <strong>Allow replies</strong> and <strong>Allow approvals</strong> are on by default. You decide on each request. Filo never approves a request for you.</p>
+<h2 id="scope">Change access for one device</h2>
+<p>Before pairing, adjust access in <strong>Connect phone</strong> on Windows. After pairing, open <strong>Paired devices</strong>, find the phone and click <strong>Access</strong>. If the same phone has a local and a remote pairing, change each one separately.</p>
+<ul>
+<li><strong>Share less.</strong> For either agent, switch from <strong>All shared</strong> to <strong>Projects</strong> or <strong>Selected threads</strong>. A Codex project includes future threads in the same folder. An Antigravity project includes only the threads selected at that time.</li>
+<li><strong>Make the phone read-only.</strong> Clear both <strong>Allow replies</strong> and <strong>Allow approvals</strong>. Leave <strong>More access</strong> off. Replies and approvals are independent, so turning off one leaves the other unchanged.</li>
+<li><strong>Save your changes.</strong> Click <strong>Review access → Confirm changes</strong> and let your phone sync. You can keep the existing pairing. Filters on your phone only change what appears in the list.</li>
+</ul>
+<figure class="figure phone art-read"><a aria-label="Open a larger view. An example after limiting access to one thread and clearing replies and approvals." class="snap zoom zoom-read" href="../../assets/read-en.png" rel="noopener" target="_blank"><img alt="An example after limiting access to one thread and clearing replies and approvals." decoding="async" height="423" loading="lazy" src="../../assets/read-en.png" width="995"/></a><figcaption>This example shows a phone you’ve switched to read-only access.</figcaption></figure>
 
-<h2 id="scope">Start with a narrow scope</h2>
-<ol>
-<li>Check global sharing in Agents on Windows. Codex sharing starts enabled. Antigravity requires an explicit selection.</li>
-<li>Select sources for this device. Start with Selected threads. All shared can include future content. Older devices without individual settings may inherit the global scope. Review each device before expanding access.</li>
-<li>For reading only, clear Allow replies and Allow approvals. Leave other actions off. With replies enabled, an agent can use tools, edit files or spend credits under its existing permissions. Disabling uploads and downloads does not prevent an authorized agent from changing a project. Use a separate work environment for strict isolation.</li>
-</ol>
-<figure class="figure pc art-read"><a aria-label="Open full size. Both follow-ups and approvals are clear for read-only access." class="snap zoom zoom-read" href="../../assets/read-en.png" rel="noopener" target="_blank"><img alt="Both follow-ups and approvals are clear for read-only access." decoding="async" height="423" loading="lazy" src="../../assets/read-en.png" width="995"/></a></figure>
+<p>To restrict all your devices at once, change sharing under <strong>Agents</strong> on Windows. Each device stays within the limits you set there.</p>
+<p>Antigravity text replies require the <a href="agents.html#ag">Pocket connector</a> to be online. It can’t send approval decisions back to Antigravity. Filo can handle some Codex command and file change requests. Review other prompts in the original app.</p>
+<p>Even a read-only phone can see paths, commands, code and sensitive text in the conversation. A reply can prompt the agent to use credits, run tools or modify files. Turning off uploads and downloads only limits file transfers. The agent keeps its existing permissions. Use a separate workspace if you need strict isolation.</p>
 <h2 id="data">Where data goes</h2>
 <div class="tablewrap"><table>
 <thead>
@@ -86,7 +91,7 @@
 <li><strong>Screen capture</strong> is allowed in lists and conversations by default. Recording and casting may also work. Turn on … → Settings → Capture protection for added privacy. Filo enables protection while scanning, checking fingerprints and in the background. It cannot recall past captures or prevent an external camera from filming.</li>
 </ul>
 <h2 id="revoke">Pause, revoke or respond to a lost phone</h2>
-<figure class="figure pc art-allow"><a aria-label="Open full size. Access and Remove appear beside each device. Check which one you selected." class="snap zoom zoom-allow" href="../../assets/allow-en.png" rel="noopener" target="_blank"><img alt="Access and Remove appear beside each device. Check which one you selected." decoding="async" height="245" loading="lazy" src="../../assets/allow-en.png" width="515"/></a><figcaption>Remove revokes just the selected pairing.</figcaption></figure>
+<figure class="figure pc art-allow"><a aria-label="Open a larger view. Access and Remove appear beside each device. Check which one you selected." class="snap zoom zoom-allow" href="../../assets/allow-en.png" rel="noopener" target="_blank"><img alt="Access and Remove appear beside each device. Check which one you selected." decoding="async" height="245" loading="lazy" src="../../assets/allow-en.png" width="515"/></a><figcaption>Remove revokes just the selected pairing.</figcaption></figure>
 <p><strong>If a phone is lost</strong>, open Paired devices on every paired PC and remove the phone’s local and remote pairings. If you are unsure which device to remove, click <strong>Stop</strong> first. Revoke any unused node separately in Tailscale, then check recent agent activity and file changes.</p>
 <ul>
 <li>To pause a single device, clear every agent for it and confirm. Restore the desired scope later. Review Windows automatic connection after editing permissions.</li>
@@ -94,9 +99,9 @@
 <li>Revocation blocks future access. An offline phone learns about the change at its next check. Previously seen content, saved files and tasks already accepted by an agent can persist. Inspect the original conversation before stopping work.</li>
 </ul>
 <p class="minilinks"><a href="../../SECURITY.en.html">Report privately</a><a href="https://tailscale.com/privacy-policy">Tailscale privacy</a><a href="https://openai.com/policies/privacy-policy/">OpenAI privacy</a><a href="https://policies.google.com/privacy">Google privacy</a></p>
-<div class="nextdoc"><a href="../../SECURITY.en.html"><span>Read next</span>Security reports<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg></a><a href="#main">Back to top ↑</a></div></article><aside class="rightdoc"><nav aria-label="On this page" class="indexnav"><h3>On this page</h3><a href="#scope">Sharing scope</a><a href="#data">Data flow</a><a href="#android">Android permissions</a><a href="#revoke">Revoke access</a></nav></aside></main>
+<div class="nextdoc"><a href="../../SECURITY.en.html"><span>Read next</span>Security reports<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg></a><a href="#main">Back to top ↑</a></div></article><aside class="rightdoc"><nav aria-label="On this page" class="indexnav"><h3>On this page</h3><a href="#scope">Device access</a><a href="#data">Data flow</a><a href="#android">Android permissions</a><a href="#revoke">Revoke access</a></nav></aside></main>
 <footer class="foot frame">
-  <div class="byline"><a href="../../../index.en.html"><img width="28" height="28" src="../../assets/filo.png" alt="">Filo</a> by <a href="https://github.com/Weirshaw">Weirshaw</a></div>
-  <div class="footlinks"><a href="start.html">Pair your PC</a><a href="agents.html">Guides</a><a href="privacy.html">Privacy</a><a href="help.html">Help</a><a href="../../SECURITY.en.html">Security</a><a href="https://github.com/Weirshaw/Filo/blob/main/README.en.md">GitHub</a></div>
+<div class="byline"><a href="../../../index.en.html"><img alt="" height="28" src="../../assets/filo.png" width="28"/>Filo</a> by <a href="https://github.com/Weirshaw">Weirshaw</a></div>
+<div class="footlinks"><a href="start.html">Pair your PC</a><a href="agents.html">Guides</a><a href="privacy.html">Privacy</a><a href="help.html">Help</a><a href="../../SECURITY.en.html">Security</a><a href="https://github.com/Weirshaw/Filo/blob/main/README.en.md">GitHub</a></div>
 </footer>
 </body></html>

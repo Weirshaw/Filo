@@ -1,49 +1,55 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; font-src 'self' file:; object-src 'none'; script-src 'none'; form-action 'none'; base-uri 'none'">
-<title>Filo · 让一台手机看见一条对话，意味着什么？</title>
-<meta name="description" content="电脑上的智能体仍在原项目里工作。为了让你能在手机上读到回复，Filo 会把获准的内容传到手机。即使只开了阅读，旧消息里也可能已有路径、命令、代码和私密文字。">
-<link rel="canonical" href="https://weirshaw.github.io/Filo/preview/docs/zh-CN/privacy.html">
-<link rel="alternate" hreflang="zh-CN" href="privacy.html">
-<link rel="alternate" hreflang="en" href="../en/privacy.html">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Filo">
-<meta property="og:title" content="Filo · 让一台手机看见一条对话，意味着什么？">
-<meta property="og:description" content="电脑上的智能体仍在原项目里工作。为了让你能在手机上读到回复，Filo 会把获准的内容传到手机。即使只开了阅读，旧消息里也可能已有路径、命令、代码和私密文字。">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:url" content="https://weirshaw.github.io/Filo/preview/docs/zh-CN/privacy.html">
-<meta property="og:image" content="https://weirshaw.github.io/Filo/preview/assets/filo-zh.png">
-<meta property="og:image:alt" content="Filo 在安卓手机上接续电脑里的对话">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="../../assets/filo.png">
-<link rel="stylesheet" href="../../style.css?v=399500c165">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="light dark" name="color-scheme"/>
+<meta content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; font-src 'self' file:; object-src 'none'; script-src 'none'; form-action 'none'; base-uri 'none'" http-equiv="Content-Security-Policy"/>
+<title>Filo · 数据与权限</title>
+<meta content="新配对的手机默认可以读取 Codex 和 Antigravity 的全部可共享对话，包括之前的消息和以后新增的对话。允许续聊和允许审批也默认开启。审批仍由你逐项确认或拒绝，Filo 不会替你点同意。" name="description"/>
+<link href="https://weirshaw.github.io/Filo/preview/docs/zh-CN/privacy.html" rel="canonical"/>
+<link href="privacy.html" hreflang="zh-CN" rel="alternate"/>
+<link href="../en/privacy.html" hreflang="en" rel="alternate"/>
+<meta content="website" property="og:type"/>
+<meta content="Filo" property="og:site_name"/>
+<meta content="Filo · 数据与权限" property="og:title"/>
+<meta content="新配对的手机默认可以读取 Codex 和 Antigravity 的全部可共享对话，包括之前的消息和以后新增的对话。允许续聊和允许审批也默认开启。审批仍由你逐项确认或拒绝，Filo 不会替你点同意。" property="og:description"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="https://weirshaw.github.io/Filo/preview/docs/zh-CN/privacy.html" property="og:url"/>
+<meta content="https://weirshaw.github.io/Filo/preview/assets/filo-zh.png" property="og:image"/>
+<meta content="Filo 在安卓手机上接续电脑里的对话" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="../../assets/filo.png" rel="icon" type="image/png"/>
+<link href="../../style.css?v=e03c769fd7" rel="stylesheet"/>
 </head>
 <body class="guide reader page-privacy">
 <a class="skip" href="#main">跳到正文</a>
 <header class="masthead">
- <nav class="nav frame" aria-label="页面导航">
-  <a href="../../../index.html" class="word"><img width="36" height="36" src="../../assets/filo.png" alt="">Filo</a>
-  <div class="navlinks"><a href="../../../index.html#tour">功能</a><a href="../../../index.html#start">快速上手</a><a href="start.html">使用指南</a><a href="../../../index.html#faq">常见问题</a></div>
-  <div class="utils">
-   <a class="lang" href="../en/privacy.html" hreflang="en" lang="en"><svg aria-hidden="true" class="ico i-globe" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2.4 12h19.2M12 2.4Q3.7 12 12 21.6T12 2.4ZM21.6 12A9.6 9.6 0 1 1 2.4 12a9.6 9.6 0 1 1 19.2 0Z"/></svg>English</a>
-   <a class="source" aria-label="Filo · GitHub" href="https://github.com/Weirshaw/Filo"><svg aria-hidden="true" class="ico github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.26.8-.56v-2.2c-3.7.81-4.47-1.58-4.47-1.58-.6-1.5-1.46-1.9-1.46-1.9-1.19-.81.1-.8.1-.8 1.31.09 2.01 1.36 2.01 1.36 1.16 2.01 3.06 1.43 3.81 1.09.11-.84.45-1.42.84-1.75-2.94-.33-6.03-1.46-6.03-6.49 0-1.44.52-2.6 1.36-3.53-.13-.33-.59-1.67.13-3.46 0 0 1.11-.35 3.63 1.35a12.9 12.9 0 0 1 6.61 0c2.53-1.7 3.63-1.35 3.63-1.35.72 1.79.26 3.13.13 3.46a5.08 5.08 0 0 1 1.36 3.53c0 5.05-3.1 6.16-6.05 6.49.47.41.9 1.2.9 2.45v3.33c0 .32.21.67.82.56A11.7 11.7 0 0 0 12 .6Z"/></svg><span>GitHub</span></a>
-   <details class="menu" name="nav"><summary aria-label="菜单"><svg aria-hidden="true" class="ico i-menu" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 8h18M3 16h18"/></svg><svg aria-hidden="true" class="ico i-cross" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 5l14 14M19 5 5 19"/></svg></summary><div><a href="../../../index.html#tour">功能</a><a href="../../../index.html#start">快速上手</a><a href="start.html">使用指南</a><a href="../../../index.html#faq">常见问题</a></div></details>
-  </div>
- </nav>
+<nav aria-label="页面导航" class="nav frame">
+<a class="word" href="../../../index.html"><img alt="" height="36" src="../../assets/filo.png" width="36"/>Filo</a>
+<div class="navlinks"><a href="../../../index.html#tour">功能</a><a href="../../../index.html#start">快速上手</a><a href="start.html">使用指南</a><a href="../../../index.html#faq">常见问题</a></div>
+<div class="utils">
+<a class="lang" href="../en/privacy.html" hreflang="en" lang="en"><svg aria-hidden="true" class="ico i-globe" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M2.4 12h19.2M12 2.4Q3.7 12 12 21.6T12 2.4ZM21.6 12A9.6 9.6 0 1 1 2.4 12a9.6 9.6 0 1 1 19.2 0Z"></path></svg>English</a>
+<a aria-label="Filo · GitHub" class="source" href="https://github.com/Weirshaw/Filo"><svg aria-hidden="true" class="ico github" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.26.8-.56v-2.2c-3.7.81-4.47-1.58-4.47-1.58-.6-1.5-1.46-1.9-1.46-1.9-1.19-.81.1-.8.1-.8 1.31.09 2.01 1.36 2.01 1.36 1.16 2.01 3.06 1.43 3.81 1.09.11-.84.45-1.42.84-1.75-2.94-.33-6.03-1.46-6.03-6.49 0-1.44.52-2.6 1.36-3.53-.13-.33-.59-1.67.13-3.46 0 0 1.11-.35 3.63 1.35a12.9 12.9 0 0 1 6.61 0c2.53-1.7 3.63-1.35 3.63-1.35.72 1.79.26 3.13.13 3.46a5.08 5.08 0 0 1 1.36 3.53c0 5.05-3.1 6.16-6.05 6.49.47.41.9 1.2.9 2.45v3.33c0 .32.21.67.82.56A11.7 11.7 0 0 0 12 .6Z"></path></svg><span>GitHub</span></a>
+<details class="menu" name="nav"><summary aria-label="菜单"><svg aria-hidden="true" class="ico i-menu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"></path></svg><svg aria-hidden="true" class="ico i-cross" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"></path></svg></summary><div><a href="../../../index.html#tour">功能</a><a href="../../../index.html#start">快速上手</a><a href="start.html">使用指南</a><a href="../../../index.html#faq">常见问题</a></div></details>
+</div>
+</nav>
 </header>
-<main class="frame readgrid" id="main"><aside class="leftdoc"><nav aria-label="指南目录" class="toc"><h3>第一次用</h3><a href="demo.html">手机离线体验</a><a href="download.html">安装与更新</a><a href="start.html">第一次连接</a><h3>日常使用</h3><a href="agents.html">对话与智能体</a><a href="remote.html">远程连接</a><a aria-current="page" class="sel" href="privacy.html">数据与权限</a><h3>帮助</h3><a href="help.html">常见问题</a><a href="../../SECURITY.html">安全反馈</a></nav></aside><details class="drawer"><summary><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M3 4q4-2 9 1 5-3 9-1v15q-5-2-9 1-4-3-9-1zM12 5v15"></path></svg><span>指南目录</span><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"></path></svg></summary><div><nav aria-label="指南目录" class="toc"><h3>第一次用</h3><a href="demo.html">手机离线体验</a><a href="download.html">安装与更新</a><a href="start.html">第一次连接</a><h3>日常使用</h3><a href="agents.html">对话与智能体</a><a href="remote.html">远程连接</a><a aria-current="page" class="sel" href="privacy.html">数据与权限</a><h3>帮助</h3><a href="help.html">常见问题</a><a href="../../SECURITY.html">安全反馈</a></nav><nav aria-label="这一页" class="indexnav"><h3>这一页</h3><a href="#scope">共享范围</a><a href="#data">数据流向</a><a href="#android">安卓权限</a><a href="#revoke">暂停与撤销</a></nav></div></details><article class="prose bodycopy"><div class="crumb"><a href="../../../index.html">Filo</a><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"></path></svg>使用指南<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"></path></svg><b>数据与权限</b></div><h1>让一台手机看见一条对话，意味着什么？</h1>
-<p class="lede">电脑上的智能体仍在原项目里工作。为了让你能在手机上读到回复，Filo 会把获准的内容传到手机。即使只开了阅读，旧消息里也可能已有路径、命令、代码和私密文字。</p>
-<h2 id="scope">先选范围</h2>
-<ol>
-<li>在电脑「智能体」检查全局共享。Codex 共享开关默认打开。Antigravity 需要手动选择对话。</li>
-<li>为这台设备勾选来源。建议先用「指定对话」。选「全部可共享」也会开放以后新增且符合条件的内容。旧版尚未单独设置权限的设备可能沿用全局范围，扩大共享前逐台核对。</li>
-<li>只读时取消「允许续聊」「允许审批」，其余操作保持关闭。允许续聊后，智能体可能按原有权限调用工具、写入文件或消耗额度。关掉文件上传和下载也不能阻止已获准的智能体修改项目。严格隔离请使用独立的工作环境。</li>
-</ol>
-<figure class="figure pc art-read"><a aria-label="打开大图，只读时续聊和审批都没有勾选。" class="snap zoom zoom-read" href="../../assets/read.png" rel="noopener" target="_blank"><img alt="只读时续聊和审批都没有勾选。" decoding="async" height="423" loading="lazy" src="../../assets/read.png" width="995"/></a></figure>
+<main class="frame readgrid" id="main"><aside class="leftdoc"><nav aria-label="指南目录" class="toc"><h3>第一次用</h3><a href="demo.html">手机离线体验</a><a href="download.html">安装与更新</a><a href="start.html">第一次连接</a><h3>日常使用</h3><a href="agents.html">对话与智能体</a><a href="remote.html">远程连接</a><a aria-current="page" class="sel" href="privacy.html">数据与权限</a><h3>帮助</h3><a href="help.html">常见问题</a><a href="../../SECURITY.html">安全反馈</a></nav></aside><details class="drawer"><summary><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M3 4q4-2 9 1 5-3 9-1v15q-5-2-9 1-4-3-9-1zM12 5v15"></path></svg><span>指南目录</span><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"></path></svg></summary><div><nav aria-label="指南目录" class="toc"><h3>第一次用</h3><a href="demo.html">手机离线体验</a><a href="download.html">安装与更新</a><a href="start.html">第一次连接</a><h3>日常使用</h3><a href="agents.html">对话与智能体</a><a href="remote.html">远程连接</a><a aria-current="page" class="sel" href="privacy.html">数据与权限</a><h3>帮助</h3><a href="help.html">常见问题</a><a href="../../SECURITY.html">安全反馈</a></nav><nav aria-label="这一页" class="indexnav"><h3>这一页</h3><a href="#scope">按设备调整权限</a><a href="#data">数据流向</a><a href="#android">安卓权限</a><a href="#revoke">暂停与撤销</a></nav></div></details><article class="prose bodycopy"><div class="crumb"><a href="../../../index.html">Filo</a><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"></path></svg>使用指南<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"></path></svg><b>数据与权限</b></div><h1>手机能看到什么，能做什么？</h1>
+<p class="lede">新配对的手机默认可以读取 Codex 和 Antigravity 的<strong>全部可共享对话</strong>，包括之前的消息和以后新增的对话。<strong>允许续聊</strong>和<strong>允许审批</strong>也默认开启。审批仍由你逐项确认或拒绝，Filo 不会替你点同意。</p>
+<h2 id="scope">按设备调整权限</h2>
+<p>配对前可以直接在电脑的「连接手机」页面修改。配对后，打开 <strong>配对设备</strong>，找到这台手机，点 <strong>权限</strong>。同一部手机如果分别配过同网和远程连接，两份权限要分开改。</p>
+<ul>
+<li><strong>只看一个项目或几条对话</strong>　把「全部可共享」改为「指定项目」或「指定对话」。选项目时，Codex 会包含该目录今后新开的对话，Antigravity 只包含这次选中的现有对话。</li>
+<li><strong>只读</strong>　取消「允许续聊」和「允许审批」，让「其他权限」保持关闭。续聊和审批互相独立，关掉其中一项不会改变另一项。</li>
+<li><strong>改完后</strong>　点「核对权限 → 确认修改」。等手机同步即可，不用重新扫码。在手机上切换标签或隐藏对话只会改变列表，不会撤销访问权。</li>
+</ul>
+<figure class="figure phone art-read"><a aria-label="打开大图，调整后的例子。只共享一条对话，续聊和审批都已取消。" class="snap zoom zoom-read" href="../../assets/read.png" rel="noopener" target="_blank"><img alt="调整后的例子。只共享一条对话，续聊和审批都已取消。" decoding="async" height="423" loading="lazy" src="../../assets/read.png" width="995"/></a><figcaption>只读示例。这台设备只能查看选中的一条对话。</figcaption></figure>
+
+<p>想同时限制所有设备，请在电脑的「智能体」里改共享范围。每台设备只能在电脑开放的范围内使用。</p>
+<p>Antigravity 文字续聊需要<a href="agents.html#ag">「Pocket 连接」</a>在线。目前它不能回传审批决定。Codex 只会把部分命令和文件修改请求交给 Filo，其他请求请在原应用里处理。</p>
+<p>对话里可能有路径、命令、代码和私密文字，开了只读也能看到。发消息可能让智能体使用额度、运行工具或改动项目。关闭文件上传和下载只会限制文件传输，智能体仍能在原有权限内工作。需要严格隔离时，请用独立的工作环境。</p>
 <h2 id="data">数据经过哪里</h2>
 <div class="tablewrap"><table>
 <thead>
@@ -93,9 +99,9 @@
 <li>撤销会阻止今后访问。离线手机要等下次核验才知道变化。已经读到的内容、另存的文件和已交给智能体的任务可能保留。检查原对话后再决定是否停止任务。</li>
 </ul>
 <p class="minilinks"><a href="../../SECURITY.html">安全问题请私下报告</a><a href="https://tailscale.com/privacy-policy">Tailscale 隐私政策</a><a href="https://openai.com/policies/privacy-policy/">OpenAI 隐私政策</a><a href="https://policies.google.com/privacy">Google 隐私政策</a></p>
-<div class="nextdoc"><a href="../../SECURITY.html"><span>继续阅读</span>安全反馈<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg></a><a href="#main">回到顶部 ↑</a></div></article><aside class="rightdoc"><nav aria-label="这一页" class="indexnav"><h3>这一页</h3><a href="#scope">共享范围</a><a href="#data">数据流向</a><a href="#android">安卓权限</a><a href="#revoke">暂停与撤销</a></nav></aside></main>
+<div class="nextdoc"><a href="../../SECURITY.html"><span>继续阅读</span>安全反馈<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg></a><a href="#main">回到顶部 ↑</a></div></article><aside class="rightdoc"><nav aria-label="这一页" class="indexnav"><h3>这一页</h3><a href="#scope">按设备调整权限</a><a href="#data">数据流向</a><a href="#android">安卓权限</a><a href="#revoke">暂停与撤销</a></nav></aside></main>
 <footer class="foot frame">
-  <div class="byline"><a href="../../../index.html"><img width="28" height="28" src="../../assets/filo.png" alt="">Filo</a> by <a href="https://github.com/Weirshaw">Weirshaw</a></div>
-  <div class="footlinks"><a href="start.html">连接电脑</a><a href="agents.html">使用指南</a><a href="privacy.html">数据与权限</a><a href="help.html">排查问题</a><a href="../../SECURITY.html">安全反馈</a><a href="https://github.com/Weirshaw/Filo">GitHub</a></div>
+<div class="byline"><a href="../../../index.html"><img alt="" height="28" src="../../assets/filo.png" width="28"/>Filo</a> by <a href="https://github.com/Weirshaw">Weirshaw</a></div>
+<div class="footlinks"><a href="start.html">连接电脑</a><a href="agents.html">使用指南</a><a href="privacy.html">数据与权限</a><a href="help.html">排查问题</a><a href="../../SECURITY.html">安全反馈</a><a href="https://github.com/Weirshaw/Filo">GitHub</a></div>
 </footer>
 </body></html>
