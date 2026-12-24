@@ -1,68 +1,100 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; font-src 'self' file:; object-src 'none'; script-src 'none'; form-action 'none'; base-uri 'none'">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="light dark" name="color-scheme"/>
+<meta content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; font-src 'self' file:; object-src 'none'; script-src 'none'; form-action 'none'; base-uri 'none'" http-equiv="Content-Security-Policy"/>
 <title>Filo · 项目介绍</title>
-<meta name="description" content="Filo 把电脑上的 AI 对话带到安卓手机。 在 Windows 上交给 Codex 或 Google Antigravity 的任务，出门后也能看进度、读回复、接着聊。">
-<link rel="canonical" href="https://weirshaw.github.io/Filo/preview/README.html">
-<link rel="alternate" hreflang="zh-CN" href="README.html">
-<link rel="alternate" hreflang="en" href="README.en.html">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Filo">
-<meta property="og:title" content="Filo · 项目介绍">
-<meta property="og:description" content="Filo 把电脑上的 AI 对话带到安卓手机。 在 Windows 上交给 Codex 或 Google Antigravity 的任务，出门后也能看进度、读回复、接着聊。">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:url" content="https://weirshaw.github.io/Filo/preview/README.html">
-<meta property="og:image" content="https://weirshaw.github.io/Filo/preview/assets/filo-zh.png">
-<meta property="og:image:alt" content="Filo 在安卓手机上接续电脑里的对话">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="assets/filo.png">
-<link rel="stylesheet" href="style.css?v=399500c165">
+<meta content="在电脑上用 Codex 或 Google Antigravity，出门后用 Filo 在安卓手机上接着聊。" name="description"/>
+<link href="https://weirshaw.github.io/Filo/preview/README.html" rel="canonical"/>
+<link href="README.html" hreflang="zh-CN" rel="alternate"/>
+<link href="README.en.html" hreflang="en" rel="alternate"/>
+<meta content="website" property="og:type"/>
+<meta content="Filo" property="og:site_name"/>
+<meta content="Filo · 项目介绍" property="og:title"/>
+<meta content="在电脑上用 Codex 或 Google Antigravity，出门后用 Filo 在安卓手机上接着聊。" property="og:description"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="https://weirshaw.github.io/Filo/preview/README.html" property="og:url"/>
+<meta content="https://weirshaw.github.io/Filo/preview/assets/filo-zh.png" property="og:image"/>
+<meta content="Filo 在安卓手机上接续电脑里的对话" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="assets/filo.png" rel="icon" type="image/png"/>
+<link href="style.css?v=bfd132a94b" rel="stylesheet"/>
 </head>
 <body class="reader readme page-readme">
 <a class="skip" href="#main">跳到正文</a>
 <header class="masthead">
- <nav class="nav frame" aria-label="页面导航">
-  <a href="../index.html" class="word"><img width="36" height="36" src="assets/filo.png" alt="">Filo</a>
-  <div class="navlinks"><a href="../index.html#tour">功能</a><a href="../index.html#start">快速上手</a><a href="docs/zh-CN/start.html">使用指南</a><a href="../index.html#faq">常见问题</a></div>
-  <div class="utils">
-   <a class="lang" href="README.en.html" hreflang="en" lang="en"><svg aria-hidden="true" class="ico i-globe" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2.4 12h19.2M12 2.4Q3.7 12 12 21.6T12 2.4ZM21.6 12A9.6 9.6 0 1 1 2.4 12a9.6 9.6 0 1 1 19.2 0Z"/></svg>English</a>
-   <a class="source" aria-label="Filo · GitHub" href="https://github.com/Weirshaw/Filo"><svg aria-hidden="true" class="ico github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.26.8-.56v-2.2c-3.7.81-4.47-1.58-4.47-1.58-.6-1.5-1.46-1.9-1.46-1.9-1.19-.81.1-.8.1-.8 1.31.09 2.01 1.36 2.01 1.36 1.16 2.01 3.06 1.43 3.81 1.09.11-.84.45-1.42.84-1.75-2.94-.33-6.03-1.46-6.03-6.49 0-1.44.52-2.6 1.36-3.53-.13-.33-.59-1.67.13-3.46 0 0 1.11-.35 3.63 1.35a12.9 12.9 0 0 1 6.61 0c2.53-1.7 3.63-1.35 3.63-1.35.72 1.79.26 3.13.13 3.46a5.08 5.08 0 0 1 1.36 3.53c0 5.05-3.1 6.16-6.05 6.49.47.41.9 1.2.9 2.45v3.33c0 .32.21.67.82.56A11.7 11.7 0 0 0 12 .6Z"/></svg><span>GitHub</span></a>
-   <details class="menu" name="nav"><summary aria-label="菜单"><svg aria-hidden="true" class="ico i-menu" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 8h18M3 16h18"/></svg><svg aria-hidden="true" class="ico i-cross" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 5l14 14M19 5 5 19"/></svg></summary><div><a href="../index.html#tour">功能</a><a href="../index.html#start">快速上手</a><a href="docs/zh-CN/start.html">使用指南</a><a href="../index.html#faq">常见问题</a></div></details>
-  </div>
- </nav>
+<nav aria-label="页面导航" class="nav frame">
+<a class="word" href="../index.html"><img alt="" height="36" src="assets/filo.png" width="36"/>Filo</a>
+<div class="navlinks"><a href="../index.html#tour">功能</a><a href="../index.html#start">快速上手</a><a href="docs/zh-CN/start.html">使用指南</a><a href="../index.html#faq">常见问题</a></div>
+<div class="utils">
+<a class="lang" href="README.en.html" hreflang="en" lang="en"><svg aria-hidden="true" class="ico i-globe" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M2.4 12h19.2M12 2.4Q3.7 12 12 21.6T12 2.4ZM21.6 12A9.6 9.6 0 1 1 2.4 12a9.6 9.6 0 1 1 19.2 0Z"></path></svg>English</a>
+<a aria-label="Filo · GitHub" class="source" href="https://github.com/Weirshaw/Filo"><svg aria-hidden="true" class="ico github" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.26.8-.56v-2.2c-3.7.81-4.47-1.58-4.47-1.58-.6-1.5-1.46-1.9-1.46-1.9-1.19-.81.1-.8.1-.8 1.31.09 2.01 1.36 2.01 1.36 1.16 2.01 3.06 1.43 3.81 1.09.11-.84.45-1.42.84-1.75-2.94-.33-6.03-1.46-6.03-6.49 0-1.44.52-2.6 1.36-3.53-.13-.33-.59-1.67.13-3.46 0 0 1.11-.35 3.63 1.35a12.9 12.9 0 0 1 6.61 0c2.53-1.7 3.63-1.35 3.63-1.35.72 1.79.26 3.13.13 3.46a5.08 5.08 0 0 1 1.36 3.53c0 5.05-3.1 6.16-6.05 6.49.47.41.9 1.2.9 2.45v3.33c0 .32.21.67.82.56A11.7 11.7 0 0 0 12 .6Z"></path></svg><span>GitHub</span></a>
+<details class="menu" name="nav"><summary aria-label="菜单"><svg aria-hidden="true" class="ico i-menu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"></path></svg><svg aria-hidden="true" class="ico i-cross" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"></path></svg></summary><div><a href="../index.html#tour">功能</a><a href="../index.html#start">快速上手</a><a href="docs/zh-CN/start.html">使用指南</a><a href="../index.html#faq">常见问题</a></div></details>
+</div>
+</nav>
 </header>
-<main class="frame single" id="main"><article class="repo prose">
-<h1 class="sr-only">Filo</h1>
-<p class="widebrand">
+<main class="frame single" id="main"><article class="repo prose"><h1 class="sr-only">Filo</h1><p class="widebrand">
 <a href="https://weirshaw.github.io/Filo/">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/filo-zh-dark.png"/>
-<img alt="Filo · 离开电脑，也能接着聊。手机上是影展短片的示例对话。" src="assets/filo-zh.png"/>
+<img alt="Filo · 离开电脑，也能接着聊。手机上的 Codex 对话。" src="assets/filo-zh.png"/>
 </picture>
 </a>
 </p>
-<p class="readnav navrow links4"><a href="https://weirshaw.github.io/Filo/">官网</a><a href="docs/zh-CN/start.html">图文指南</a><a href="docs/zh-CN/demo.html">离线示例</a><a href="README.en.html">English</a></p>
-<p class="lede"><strong>Filo 把电脑上的 AI 对话带到安卓手机。</strong> 在 Windows 上交给 Codex 或 Google Antigravity 的任务，出门后也能看进度、读回复、接着聊。</p>
-<h2 id="support">在路上改一版片头</h2>
-<p>打开「沿岸影展」离线示例。Codex 刚把片头剪到 12 秒，你想让片名晚一点出现。</p>
-<ul>
-<li><strong>看效果</strong>　点文件夹里的「成果」，跳到带预览的回复。命令和工具记录默认收起。</li>
-<li><strong>补一句</strong>　在原对话里写下「保留海浪声，片名再晚一秒」。示例里的消息只在手机上演示。</li>
-<li><strong>留到电脑</strong>　连上自己的电脑后，可以点「留到电脑 → 看效果」。回到 Windows，打开「从手机接着做」就能找到它。</li>
-</ul>
-<p class="navrow links2"><a href="docs/zh-CN/demo.html">跟着示例走一遍</a><a href="docs/zh-CN/agents.html#review">哪些请求能审批</a></p>
-<h2 id="start">连接自己的电脑</h2>
-<p>让两台设备接入同一个可信网络。在 Windows 端选一条对话，生成配对码。打开安卓端 Filo 扫码，两端的 8 位指纹完全一致再确认。</p>
-<p>每台手机的权限由你在电脑上设置。Antigravity 续聊需要启用「Pocket 连接」。Codex 的部分命令和文件修改可以在手机上逐项审批。</p>
-<p class="navrow links4"><a href="docs/zh-CN/start.html">安装与配对</a><a href="docs/zh-CN/remote.html">出门使用</a><a href="docs/zh-CN/privacy.html">管理权限</a><a href="docs/zh-CN/help.html">常见问题</a></p>
-
+<p class="readnav navrow links4"><a href="https://weirshaw.github.io/Filo/">官网</a><a href="docs/zh-CN/start.html">配对指南</a><a href="docs/zh-CN/demo.html">离线示例</a><a href="README.en.html">English</a></p>
+<p class="lede"><strong>在电脑上用 Codex 或 Google Antigravity，出门后用 Filo 在安卓手机上接着聊。</strong></p>
+<p>出门前，你让 Codex 跑了一轮测试。路上打开 Filo，发现有两项没过。直接回一句「先修这两项」就行，报错信息还在原对话里。</p>
+<h2 id="start">快速上手</h2>
+<p>先在 Windows 上登录你常用的智能体，再给电脑和手机<a href="docs/zh-CN/download.html">装好 Filo</a>，让两台设备连上同一个可信网络。</p>
+<ol>
+<li><strong>在电脑上选一条对话。</strong> 双击 <code>Pocket.exe</code> 打开 Filo。用 Antigravity 的话，先在「智能体」里选好要共享的对话。回到「连接总览」，点「同一网络 → 连接手机」，选择智能体，再从「指定对话」里勾选一条。</li>
+<li><strong>决定手机能做什么。</strong> 想回复消息，勾选「允许续聊」。用 Antigravity 还需<a href="docs/zh-CN/agents.html#ag">启用连接组件</a>。只想看进度，就取消续聊和审批，其他权限保持关闭。核对后生成二维码。</li>
+<li><strong>用手机扫码。</strong> 打开 Filo，点「扫码连接」。核对两边的 8 位指纹，完全一致再确认。打开刚才选的对话，看到和电脑上一样的最新回复，就连好了。</li>
+</ol>
+<p class="navrow links2"><a href="docs/zh-CN/start.html">查看配对图解</a><a href="docs/zh-CN/demo.html">手边只有手机？试试离线示例</a></p>
+<h2 id="support">手机上能做什么？</h2>
+<p>对话再长，也不用从头翻。点右上角的文件夹，在「问答速览」里找之前的问题，或从「成果」跳到附带文件的那条回复。命令和工具记录默认收起，想看时再展开。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th scope="col">操作</th>
+<th scope="col">Codex</th>
+<th scope="col">Google Antigravity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>继续原对话</td>
+<td data-col="Codex">为这台手机开启「允许续聊」</td>
+<td data-col="Google Antigravity">启用「Pocket 连接」，再为共享对话和这台手机开启文字续聊</td>
+</tr>
+<tr>
+<td>审批请求</td>
+<td data-col="Codex">开启审批后，可处理 Filo 收到的部分命令和文件修改请求</td>
+<td data-col="Google Antigravity">在电脑上处理</td>
+</tr>
+<tr>
+<td>查看成果</td>
+<td data-col="Codex">开通下载后可预览部分图片或保存文件。查看 Git 变更还需共享项目并单独授权</td>
+<td data-col="Google Antigravity">手机看文字回复，电脑看文件</td>
+</tr>
+<tr>
+<td>新建对话</td>
+<td data-col="Codex">获得新建权限后，可在授权的项目里新建</td>
+<td data-col="Google Antigravity">需单独授权，仅限「Pocket 连接」的专属项目</td>
+</tr>
+</tbody>
+</table></div>
+<p class="navrow links2"><a href="docs/zh-CN/agents.html">查看完整功能和权限</a><a href="docs/zh-CN/privacy.html">了解数据如何传输和保存</a></p>
+<h2 id="away">出门前</h2>
+<p>手机和电脑在同一网络时可以直连。出门后想用流量或其他 Wi-Fi，记得提前通过 Tailscale 单独配对一次。让电脑保持唤醒、联网，把 Filo 最小化到托盘就行。下次在手机上打开 Filo，它会尝试自动重连。</p>
+<p class="navrow links2"><a href="docs/zh-CN/remote.html">设置远程连接</a><a href="docs/zh-CN/help.html">排查连接问题</a></p>
 </article></main>
 <footer class="foot frame">
-  <div class="byline"><a href="../index.html"><img width="28" height="28" src="assets/filo.png" alt="">Filo</a> by <a href="https://github.com/Weirshaw">Weirshaw</a></div>
-  <div class="footlinks"><a href="docs/zh-CN/start.html">连接电脑</a><a href="docs/zh-CN/agents.html">使用指南</a><a href="docs/zh-CN/privacy.html">数据与权限</a><a href="docs/zh-CN/help.html">排查问题</a><a href="SECURITY.html">安全反馈</a><a href="https://github.com/Weirshaw/Filo">GitHub</a></div>
+<div class="byline"><a href="../index.html"><img alt="" height="28" src="assets/filo.png" width="28"/>Filo</a> by <a href="https://github.com/Weirshaw">Weirshaw</a></div>
+<div class="footlinks"><a href="docs/zh-CN/start.html">连接电脑</a><a href="docs/zh-CN/agents.html">使用指南</a><a href="docs/zh-CN/privacy.html">数据与权限</a><a href="docs/zh-CN/help.html">排查问题</a><a href="SECURITY.html">安全反馈</a><a href="https://github.com/Weirshaw/Filo">GitHub</a></div>
 </footer>
 </body></html>

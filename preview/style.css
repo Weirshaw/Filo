@@ -1,6 +1,6 @@
 /* Filo | type, navigation and shared elements */
 @font-face{font-family:Outfit;src:url(face/filo-latin.woff2) format("woff2");font-style:normal;font-weight:100 900;font-display:swap}
-@font-face{font-family:"Noto Sans SC";src:url(face/filo-zh.woff2) format("woff2");font-style:normal;font-weight:100 900;font-display:swap;unicode-range:U+3000-30ff,U+3400-9fff,U+ff00-ffef}
+@font-face{font-family:"Noto Sans SC";src:url(face/filo-zh.woff2?v=97aeadaef8) format("woff2");font-style:normal;font-weight:100 900;font-display:swap;unicode-range:U+3000-30ff,U+3400-9fff,U+ff00-ffef}
 :root{
  color-scheme:light dark;
  --base:#fff;--ink:#121311;--text:#363733;--muted:#565952;--soft:#646760;
@@ -524,3 +524,40 @@ fieldset{border:none;min-inline-size:0;position:relative}
 @media(max-width:510px){.twoval{gap:7px 6px}.twoval samp{letter-spacing:.035em;font-size:16px}.comparing{padding:20px 7px 14px}.paircase>div:last-child{font-size:14px;gap:4px}.paircase>div:last-child svg{width:16px;height:16px}.prose .comparing p{font-size:13px;margin:9px 9px 0}.prose .comparing h3{font-size:15px}}
 @media(max-width:396px){.comparing>div{display:block;padding:2px 12px 0}.comparing .paircase{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0;padding-bottom:15px}.comparing .case1{border-left:none;border-top:var(--rule);padding:15px 0 6px}.paircase>div:last-child{font-size:13.5px;gap:4px}.prose .comparing p{margin:13px 10px 2px;text-align:left}}
 @media(max-width:360px){.twoval samp{font-size:14px}.comparing>div{padding:0 6px}.paircase>div:last-child{font-size:13px;gap:3px}.paircase>div:last-child svg{width:14px;height:14px}}
+
+/* Device-specific controls, kept beside the tour. */
+.compare{margin-top:40px;border-top:var(--rule);border-bottom:var(--rule)}
+.compare summary{padding:21px 0;font-size:18px;line-height:1.55;font-weight:520;letter-spacing:-.012em}
+.compare summary:hover{color:var(--muted)}
+.compare[open] .i-plus{transform:rotate(45deg) scale(.72)}
+.byagent{display:grid;grid-template-columns:1fr 1fr;margin:8px 0 28px;gap:7%}
+.byagent>div{display:flex;align-items:flex-start;flex-direction:column}
+.byagent h3{font-size:20px;font-weight:560;letter-spacing:-.017em}
+.byagent p{color:var(--muted);line-height:1.78;margin:7px 0 10px;text-wrap:pretty;flex:1}
+.byagent p:lang(en){line-height:1.55;font-size:17px}
+.byagent a{font-size:15.5px}
+#scene-view3 h3{font-size:clamp(26px,2.5vw,35px)}
+/* Repeat the short setup steps and support matrix in the reading view. */
+.prose.repo ol{counter-reset:connect;list-style:none;padding:0;display:grid;grid-template-columns:1fr;gap:14px;margin-top:23px}
+.prose.repo ol li{counter-increment:connect;position:relative;padding-left:44px;margin:0}
+.prose.repo ol li::before{content:counter(connect);display:grid;place-items:center;position:absolute;inset:2px auto auto 0;width:29px;height:29px;border-radius:50%;border:1px solid var(--strand);color:var(--ink);font:500 15px/1 var(--latin)}
+.prose.repo .navrow:not(.readnav){margin-top:20px}
+.prose.repo h2:lang(zh-CN){font-weight:650}
+.prose.repo .tablewrap td:first-child{font-weight:570;color:var(--ink)}
+@media(max-width:760px){
+ .compare{margin-top:28px}.compare summary{padding:19px 0;font-size:16px}
+ .byagent{grid-template-columns:1fr;gap:19px;margin:5px 0 21px}
+ .byagent h3{font-size:18px}.byagent p,.byagent p:lang(en){font-size:16px;margin:4px 0}
+ .prose.repo ol li{padding-left:38px}
+ .prose.repo ol li::before{height:26px;width:26px}
+ .prose.repo .links2{display:flex;flex-flow:row wrap;align-items:center;gap:0 20px}
+ .prose.repo .links2 a{font-size:15px;min-height:38px}
+ #scene-view3 h3,#scene-view3 h3:lang(en){font-size:23px}
+}
+@media(max-width:490px){
+ .tour .options label:lang(zh-CN){font-size:clamp(14px,3.9vw,16px)}
+}
+@media(max-width:350px){
+ .message .actions:lang(zh-CN){gap:13px}
+ .message .actions .plain:lang(zh-CN){font-size:14px}
+}
