@@ -1,0 +1,20 @@
+name: Feature request
+description: What would you like to do on your phone?
+title: '[Idea] '
+body:
+- type: markdown
+  attributes:
+    value: This form is public. Use a fictional example. Omit private projects and pairing details. For security reports see SECURITY.en.md.
+- type: textarea
+  id: situation
+  attributes:
+    label: When would you need this?
+    description: What made you return to the PC?
+  validations:
+    required: true
+- type: textarea
+  id: result
+  attributes:
+    label: Desired result on the phone
+  validations:
+    required: true

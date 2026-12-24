@@ -1,0 +1,47 @@
+name: 使用问题
+description: 用虚构示例说明普通问题。
+title: '[Issue] '
+body:
+- type: markdown
+  attributes:
+    value: '**内容可公开阅读。越权或泄露请按 SECURITY.md 私下报告。**
+
+      请勿粘贴真实对话、路径、日志、配对码、身份指纹、截图或账号。'
+- type: input
+  id: versions
+  attributes:
+    label: 两端版本和系统
+    description: 请写安卓、Windows、智能体版本，缺一端可填不适用。
+  validations:
+    required: true
+- type: dropdown
+  id: mode
+  attributes:
+    label: 使用场景
+    options:
+    - 离线示例
+    - 同一网络
+    - 远程连接
+    - 安装或其他
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: 操作步骤
+    description: 优先用离线示例。
+  validations:
+    required: true
+- type: textarea
+  id: outcome
+  attributes:
+    label: 期望与实际结果
+  validations:
+    required: true
+- type: checkboxes
+  id: public
+  attributes:
+    label: 隐私
+    options:
+    - label: 我已移除敏感内容。
+      required: true

@@ -1,0 +1,47 @@
+name: Report a problem
+description: Use fictional examples for non-sensitive issues.
+title: '[Issue] '
+body:
+- type: markdown
+  attributes:
+    value: '**This form is public. Use SECURITY.en.md for suspected leaks or unauthorized access.**
+
+      Omit chats, paths, logs, pairing codes, fingerprints, screenshots and accounts.'
+- type: input
+  id: versions
+  attributes:
+    label: App and OS versions
+    description: Include both app versions and the agent version if relevant.
+  validations:
+    required: true
+- type: dropdown
+  id: mode
+  attributes:
+    label: Context
+    options:
+    - Offline demo
+    - Local network
+    - Remote connection
+    - Installation or other
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps
+    description: Use the offline demo if possible.
+  validations:
+    required: true
+- type: textarea
+  id: outcome
+  attributes:
+    label: Expected and actual results
+  validations:
+    required: true
+- type: checkboxes
+  id: public
+  attributes:
+    label: Privacy
+    options:
+    - label: I removed sensitive information.
+      required: true

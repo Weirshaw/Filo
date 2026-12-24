@@ -1,0 +1,20 @@
+name: 使用建议
+description: 你在手机上想完成什么？
+title: '[Idea] '
+body:
+- type: markdown
+  attributes:
+    value: 这里公开可见，请用虚构场景。不要提交项目内容或配对资料。安全问题请参阅 SECURITY.md。
+- type: textarea
+  id: situation
+  attributes:
+    label: 使用场景
+    description: 当时手边有什么设备，哪一步让你回到了电脑？
+  validations:
+    required: true
+- type: textarea
+  id: result
+  attributes:
+    label: 想在手机上完成的事
+  validations:
+    required: true
