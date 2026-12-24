@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="The agent continues working in its original project on the PC. Filo transfers authorized content to the phone so you can read it there. Read-only access ca">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; font-src 'none'; object-src 'none'; script-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Filo · What does sharing a conversation expose?</title>
+<link rel="alternate" hreflang="zh-CN" href="../zh-CN/privacy.html"><link rel="alternate" hreflang="en" href="privacy.html">
+<link rel="icon" type="image/png" href="../../assets/filo.png">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body class="guide reader page-privacy">
+<a href="#main" class="skip">Skip to content</a>
+<header class="masthead"><nav class="nav frame" aria-label="Main menu"><a href="../../../index.en.html" class="word"><img width="39" height="39" src="../../assets/filo.png" alt="">Filo</a><div class="navlinks"><a href="../../../index.en.html" class="nav0">Product</a><a href="start.html" class="nav1">Guide</a><a href="../../README.en.html" class="nav2">README</a><a href="help.html" class="nav3">Help</a></div><a href="../zh-CN/privacy.html" class="lang" hreflang="zh-CN"><svg class="actionicon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.6"/><path d="M2.5 12h19M12 2.4c-5.9 6-5.9 13.2 0 19.2 5.9-6 5.9-13.2 0-19.2Z"/></svg>Chinese</a></nav></header>
+<main id="main" class="frame readgrid"><aside class="leftdoc"><nav class="toc" aria-label="Guides"><h3>Get started</h3><a href="demo.html">Offline demo</a><a href="download.html">Install and update</a><a href="start.html">Pair your PC</a><h3>Using Filo</h3><a href="agents.html">Threads and agents</a><a href="remote.html">Remote access</a><a href="privacy.html" class="sel" aria-current="page">Privacy and access</a><h3>Help</h3><a href="help.html">Troubleshooting</a><a href="../../SECURITY.en.html">Security reports</a></nav></aside><details class="drawer"><summary><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4q4-2 9 1 5-3 9-1v15q-5-2-9 1-4-3-9-1zM12 5v15"/></svg><span>Guides</span><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div><nav class="toc" aria-label="Guides"><h3>Get started</h3><a href="demo.html">Offline demo</a><a href="download.html">Install and update</a><a href="start.html">Pair your PC</a><h3>Using Filo</h3><a href="agents.html">Threads and agents</a><a href="remote.html">Remote access</a><a href="privacy.html" class="sel" aria-current="page">Privacy and access</a><h3>Help</h3><a href="help.html">Troubleshooting</a><a href="../../SECURITY.en.html">Security reports</a></nav><nav class="indexnav" aria-label="On this page"><h3>On this page</h3><a href="#scope">Sharing scope</a><a href="#data">Data flow</a><a href="#android">Android permissions</a><a href="#revoke">Revoke access</a></nav></div></details><article class="prose bodycopy"><div class="crumb"><a href="../../../index.en.html">Filo</a><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>Guides<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><b>Privacy and access</b></div><h1>What does sharing a conversation expose?</h1>
+<p class="lede">The agent continues working in its original project on the PC. Filo transfers authorized content to the phone so you can read it there. Read-only access can still reveal paths, commands, code or sensitive text already in the thread.</p>
+<p><em>This guide shows English labels for the Chinese-language preview.</em></p>
+<h2 id="scope">Start with a narrow scope</h2>
+<ol>
+<li>Check global sharing in Agents on Windows. Codex sharing starts enabled. Antigravity requires an explicit selection.</li>
+<li>Select sources for this device. Start with Selected threads. All shared can include future content. Older devices without individual settings may inherit the global scope. Review each device before expanding access.</li>
+<li>For reading only, clear Allow replies and Allow approvals. Leave other actions off. With replies enabled, an agent can use tools, edit files or spend credits under its existing permissions. Disabling uploads and downloads does not prevent an authorized agent from changing a project. Use a separate work environment for strict isolation.</li>
+</ol>
+<figure class="figure pc art-read"><a aria-label="Open full size. Both follow-ups and approvals are clear for read-only access." class="snap zoom zoom-read" href="../../assets/read-en.png" rel="noopener" target="_blank"><img width="995" height="423" alt="Both follow-ups and approvals are clear for read-only access." decoding="async" loading="lazy" src="../../assets/read-en.png"/></a></figure>
+<h2 id="data">Where data goes</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th scope="col">Location</th>
+<th scope="col">What it handles</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows PC</td>
+<td data-col="What it handles">Windows DPAPI protects identity and pairing records under the current user. Desktop applications manage projects, accounts and agent history. Uploaded attachments may remain as regular files in <code>uploads</code>, even after an incomplete send</td>
+</tr>
+<tr>
+<td>Android</td>
+<td data-col="What it handles">A key managed by Android Keystore protects saved pairings, text drafts, pending receipts and optional private network state. Draft recovery lasts about 12 hours. Reading markers cover up to 120 conversations. Markers older than seven days are excluded from recaps</td>
+</tr>
+<tr>
+<td>Between devices</td>
+<td data-col="What it handles">Authorized content travels over HTTPS. Local connections can go directly to the PC. Remote use requires separate Tailscale authorization and may use an encrypted relay. The network service can process accounts, device names, public keys, network addresses and connection records</td>
+</tr>
+<tr>
+<td>Agents and providers</td>
+<td data-col="What it handles">Codex or Antigravity may send messages, project context, tool results and attachments to the configured providers under their terms and organization policies. Antigravity follow-ups may appear in local command-line arguments or component logs</td>
+</tr>
+<tr>
+<td>Other apps</td>
+<td data-col="What it handles">Keyboards, clipboards, browsers, galleries, saved files and backups have their own retention policies. Filo cannot delete their copies</td>
+</tr>
+</tbody>
+</table></div>
+<p>Offline demo actions and drafts stay off the PC and model services. Local recaps use excerpts from synced text without making a separate model call.</p>
+<p>Save for PC associates a marker with a thread on your PC. During the connection, Windows holds information in memory including the device, agent, thread title, short project name and conversation ID. A title may contain part of a message. The PC can see markers from all paired devices. A phone only sees its own. <a href="agents.html#save">Marker limits and removal</a></p>
+<h2 id="android">Android permissions and screen capture</h2>
+<ul>
+<li>The <strong>camera</strong> scans pairing codes. You can also choose <strong>Scan an image</strong> to select a saved code on your phone. Treat a code as a temporary credential.</li>
+<li><strong>Networking and network state</strong> allow connections and connectivity checks. Change network state meets Android’s connected-device foreground service requirements. The built-in client does not route other apps’ traffic.</li>
+<li><strong>Notifications and foreground service</strong> support the optional Keep connected notification. Normal connections work without notification access. Keeping a connection uses power and data. See <a href="remote.html">remote access</a>.</li>
+<li><strong>Screen capture</strong> is allowed in lists and conversations by default. Recording and casting may also work. Turn on … → Settings → Capture protection for added privacy. Filo enables protection while scanning, checking fingerprints and in the background. It cannot recall past captures or prevent an external camera from filming.</li>
+</ul>
+<h2 id="revoke">Pause, revoke or respond to a lost phone</h2>
+<figure class="figure pc art-allow"><a aria-label="Open full size. Access and Remove appear beside each device. Check which one you selected." class="snap zoom zoom-allow" href="../../assets/allow-en.png" rel="noopener" target="_blank"><img width="515" height="245" alt="Access and Remove appear beside each device. Check which one you selected." decoding="async" loading="lazy" src="../../assets/allow-en.png"/></a><figcaption>Remove revokes just the selected pairing.</figcaption></figure>
+<p><strong>If a phone is lost</strong>, open Paired devices on every paired PC and remove the phone’s local and remote pairings. If you are unsure which device to remove, click <strong>Stop</strong> first. Revoke any unused node separately in Tailscale, then check recent agent activity and file changes.</p>
+<ul>
+<li>To pause a single device, clear every agent for it and confirm. Restore the desired scope later. Review Windows automatic connection after editing permissions.</li>
+<li>Removing an inactive connection on the phone does not notify that PC. Revoke there as well. Removing the current pairing can clear its drafts, reading markers and credentials. Save important text first.</li>
+<li>Revocation blocks future access. An offline phone learns about the change at its next check. Previously seen content, saved files and tasks already accepted by an agent can persist. Inspect the original conversation before stopping work.</li>
+</ul>
+<p class="minilinks"><a href="../../SECURITY.en.html">Report privately</a><a href="https://tailscale.com/privacy-policy">Tailscale privacy</a><a href="https://openai.com/policies/privacy-policy/">OpenAI privacy</a><a href="https://policies.google.com/privacy">Google privacy</a></p>
+<div class="nextdoc"><a href="../../SECURITY.en.html"><span>Read next</span>Security reports<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a href="#main">Back to top ↑</a></div></article><aside class="rightdoc"><nav class="indexnav" aria-label="On this page"><h3>On this page</h3><a href="#scope">Sharing scope</a><a href="#data">Data flow</a><a href="#android">Android permissions</a><a href="#revoke">Revoke access</a></nav></aside></main>
+<footer class="foot frame"><div class="byline"><img width="25" height="25" src="../../assets/filo.png" alt=""><b>Filo</b> by Weirshaw</div><div class="footlinks"><a href="start.html">Guide</a><a href="../../README.en.html">README</a><a href="help.html">Help</a><a href="../../SECURITY.en.html">Security</a></div></footer>
+</body></html>

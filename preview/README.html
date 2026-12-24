@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="用 Filo，在安卓手机上接着聊电脑里的 Codex 和 Google Antigravity 对话。 项目继续在 Windows 上运行。你可以在路上看回复、补一句要求，把想细看的结果留到电脑。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; font-src 'none'; object-src 'none'; script-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Filo · README</title>
+<link rel="alternate" hreflang="zh-CN" href="README.html"><link rel="alternate" hreflang="en" href="README.en.html">
+<link rel="icon" type="image/png" href="./assets/filo.png">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body class="readme reader page-readme">
+<a href="#main" class="skip">跳到正文</a>
+<header class="masthead"><nav class="nav frame" aria-label="主菜单"><a href="../index.html" class="word"><img width="39" height="39" src="assets/filo.png" alt="">Filo</a><div class="navlinks"><a href="../index.html" class="nav0">产品主页</a><a href="docs/zh-CN/start.html" class="nav1">使用指南</a><a href="README.html" class="nav2" aria-current="page">README</a><a href="docs/zh-CN/help.html" class="nav3">常见问题</a></div><a href="README.en.html" class="lang" hreflang="en"><svg class="actionicon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.6"/><path d="M2.5 12h19M12 2.4c-5.9 6-5.9 13.2 0 19.2 5.9-6 5.9-13.2 0-19.2Z"/></svg>English</a></nav></header>
+<main id="main" class="frame single"><article class="prose repo"><h1 class="sr-only">Filo</h1>
+<p class="widebrand"><img alt="Filo · 离开电脑，也能接着聊。右侧是准备影展开场短片的手机离线示例。" height="640" src="assets/filo-zh.png" width="1280"/></p>
+<p class="lede"><strong>用 Filo，在安卓手机上接着聊电脑里的 Codex 和 Google Antigravity 对话。</strong> 项目继续在 Windows 上运行。你可以在路上看回复、补一句要求，把想细看的结果留到电脑。</p>
+<p class="minilinks"><a href="docs/zh-CN/demo.html">先看离线示例</a><a href="docs/zh-CN/start.html">第一次连接</a><a href="docs/zh-CN/remote.html">出门前设置</a></p>
+<blockquote>
+<p><strong>2.0.0-rc.25 仅供本机内测，尚未开放下载。</strong> 这里提供使用文档。GitHub 自动生成的 Source code 压缩包只含仓库资料。<a href="docs/zh-CN/download.html">安装与更新</a></p>
+</blockquote>
+<h2 id="start">先让手机看见一条对话</h2>
+<p>准备一部 Android 11 及以上的 ARM64 手机、一台 Windows 10/11 x64 电脑，以及电脑上已登录的任一智能体。两端接入同一个可信网络即可。</p>
+<ol>
+<li><strong>电脑</strong>　完整解压，打开 <code>Pocket.exe</code>。确认 Filo 识别到 Codex，或在「智能体」选一条 Antigravity 对话，点「只读共享」。</li>
+<li><strong>电脑</strong>　选「同一网络 → 连接手机」。勾选智能体，选「指定对话」并完成选择。想先只看，取消续聊和审批，其他权限保持关闭。核对后生成二维码。</li>
+<li><strong>手机</strong>　打开 Filo，点「扫码连接」。两端 8 位指纹大小写完全相同才确认。找到同一个项目、同一个标题和同一句最新回复，就连好了。</li>
+</ol>
+<figure class="figure phone art-pair-result"><a aria-label="打开大图，安卓手机的 Codex 列表里只有「沿岸影展」的一条对话，右下角显示「只读」。" class="snap zoom zoom-pair-result" href="assets/pair-result.png" rel="noopener" target="_blank"><img alt="安卓手机的 Codex 列表里只有「沿岸影展」的一条对话，右下角显示「只读」。" decoding="async" height="432" loading="lazy" src="assets/pair-result.png" width="1122"/></a><figcaption>示意数据。手机上显示「只读」时，可以写草稿，等电脑授权后再手动发送。</figcaption></figure>
+
+<h2 id="support">手机上能做什么</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th scope="col">想做的事</th>
+<th scope="col">Codex</th>
+<th scope="col">Google Antigravity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>看原对话</td>
+<td data-col="Codex">按授权范围打开</td>
+<td data-col="Google Antigravity">先在电脑选好要共享的对话</td>
+</tr>
+<tr>
+<td>补一句话</td>
+<td data-col="Codex">打开续聊权限</td>
+<td data-col="Google Antigravity">启用「Pocket 连接」并允许共享和设备续聊</td>
+</tr>
+<tr>
+<td>处理请求</td>
+<td data-col="Codex">逐条核对 Filo 接到的部分命令或文件修改</td>
+<td data-col="Google Antigravity">回到电脑处理</td>
+</tr>
+<tr>
+<td>看成果</td>
+<td data-col="Codex">读文字，获准后可预览支持的图片或另存文件</td>
+<td data-col="Google Antigravity">读文字，文件在电脑上看</td>
+</tr>
+</tbody>
+</table></div>
+<p>比如，你在路上想起「保留海浪声，片名再晚一秒」。在原对话发一次就好。要在大屏看成片，点「… → 留到电脑 → 看效果」，回到 Windows 的「从手机接着做」找回它。</p>
+<p>项目和登录状态由电脑上的智能体管理。手机会收到已共享的内容。真实操作可能修改文件，也会沿用原服务的计费规则。出门使用还需要 Tailscale，电脑要保持唤醒并运行 Filo。</p>
+<p class="minilinks"><a href="docs/zh-CN/agents.html">新建、模型和权限</a><a href="docs/zh-CN/privacy.html">数据与撤权</a><a href="docs/zh-CN/help.html">排查问题</a><a href="SECURITY.html">安全反馈</a></p>
+</article></main>
+<footer class="foot frame"><div class="byline"><img width="25" height="25" src="assets/filo.png" alt=""><b>Filo</b> by Weirshaw</div><div class="footlinks"><a href="docs/zh-CN/start.html">使用指南</a><a href="docs/zh-CN/privacy.html">数据与权限</a><a href="docs/zh-CN/help.html">常见问题</a><a href="SECURITY.html">安全反馈</a></div></footer>
+</body></html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="2.0.0-rc.25 is a local preview. Public downloads are not available yet. This guide is for authorized testers. Public builds will appear in GitHub Releases ">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; font-src 'none'; object-src 'none'; script-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Filo · Install or update Filo</title>
+<link rel="alternate" hreflang="zh-CN" href="../zh-CN/download.html"><link rel="alternate" hreflang="en" href="download.html">
+<link rel="icon" type="image/png" href="../../assets/filo.png">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body class="guide reader page-download">
+<a href="#main" class="skip">Skip to content</a>
+<header class="masthead"><nav class="nav frame" aria-label="Main menu"><a href="../../../index.en.html" class="word"><img width="39" height="39" src="../../assets/filo.png" alt="">Filo</a><div class="navlinks"><a href="../../../index.en.html" class="nav0">Product</a><a href="start.html" class="nav1">Guide</a><a href="../../README.en.html" class="nav2">README</a><a href="help.html" class="nav3">Help</a></div><a href="../zh-CN/download.html" class="lang" hreflang="zh-CN"><svg class="actionicon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.6"/><path d="M2.5 12h19M12 2.4c-5.9 6-5.9 13.2 0 19.2 5.9-6 5.9-13.2 0-19.2Z"/></svg>Chinese</a></nav></header>
+<main id="main" class="frame readgrid"><aside class="leftdoc"><nav class="toc" aria-label="Guides"><h3>Get started</h3><a href="demo.html">Offline demo</a><a href="download.html" class="sel" aria-current="page">Install and update</a><a href="start.html">Pair your PC</a><h3>Using Filo</h3><a href="agents.html">Threads and agents</a><a href="remote.html">Remote access</a><a href="privacy.html">Privacy and access</a><h3>Help</h3><a href="help.html">Troubleshooting</a><a href="../../SECURITY.en.html">Security reports</a></nav></aside><details class="drawer"><summary><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4q4-2 9 1 5-3 9-1v15q-5-2-9 1-4-3-9-1zM12 5v15"/></svg><span>Guides</span><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div><nav class="toc" aria-label="Guides"><h3>Get started</h3><a href="demo.html">Offline demo</a><a href="download.html" class="sel" aria-current="page">Install and update</a><a href="start.html">Pair your PC</a><h3>Using Filo</h3><a href="agents.html">Threads and agents</a><a href="remote.html">Remote access</a><a href="privacy.html">Privacy and access</a><h3>Help</h3><a href="help.html">Troubleshooting</a><a href="../../SECURITY.en.html">Security reports</a></nav><nav class="indexnav" aria-label="On this page"><h3>On this page</h3><a href="#files">Which files</a><a href="#verify">Verify the files</a><a href="#install">First install</a><a href="#update">Updates</a></nav></div></details><article class="prose bodycopy"><div class="crumb"><a href="../../../index.en.html">Filo</a><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>Guides<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><b>Install and update</b></div><h1>Install or update Filo</h1>
+<p class="lede"><strong>2.0.0-rc.25 is a local preview. Public downloads are not available yet.</strong> This guide is for authorized testers. Public builds will appear in GitHub Releases when available.</p>
+<h2 id="files">Which file goes where?</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th scope="col">Device</th>
+<th scope="col">Candidate filename</th>
+<th scope="col">Open with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Android 11 or later, ARM64, working system WebView</td>
+<td data-col="Candidate filename"><code>Filo-2.0.0-rc.25-Android.apk</code></td>
+<td data-col="Open with">Android package installer. Look for the <a href="../../assets/filo.png">Filo icon</a></td>
+</tr>
+<tr>
+<td>Windows 10 or 11, x64, .NET Framework 4.8</td>
+<td data-col="Candidate filename"><code>Filo-2.0.0-rc.25-Windows-x64.zip</code></td>
+<td data-col="Open with">Extract everything. Launch <code>Pocket.exe</code> and keep the <code>runtime</code> folder</td>
+</tr>
+<tr>
+<td>Verification</td>
+<td data-col="Candidate filename"><code>SHA256SUMS.txt</code></td>
+<td data-col="Open with">Place beside both files</td>
+</tr>
+</tbody>
+</table></div>
+<p>You only need the APK for the offline demo. To work with a live project you need both apps and a compatible, signed-in Codex or Google Antigravity desktop installation on Windows. One agent is enough. Only connect devices and projects you are authorized to use.</p>
+<p>On GitHub, look under <strong>Assets</strong> for the intended release. GitHub’s automatic <strong>Source code (zip)</strong> and <strong>Source code (tar.gz)</strong> downloads are snapshots of this documentation repository. They contain no installers. The current builds target Android ARM64 and Windows x64.</p>
+<h2 id="verify">Verify before installing</h2>
+<p>Place the APK, ZIP and checksum file together. Open PowerShell in that folder. These commands only read files.</p>
+<pre class="command"><code class="language-powershell">Get-FileHash -Algorithm SHA256 .\Filo-2.0.0-rc.25-Android.apk, .\Filo-2.0.0-rc.25-Windows-x64.zip | Format-List Path, Hash
+Get-Content -LiteralPath .\SHA256SUMS.txt
+</code></pre>
+<p>Compare all 64 characters for each file, ignoring case. Stop if the hashes differ, the source is uncertain or your system flags a risk. <strong>The Windows programs lack Authenticode publisher signatures.</strong> Matching hashes detect changes, but cannot establish who published the files on their own. Keep system protections enabled.</p>
+<details class="checksums"><summary>Show RC25 checksums and Android certificate<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24"><path d="M4 12h16M12 4v16"></path></svg></summary><p>These checksums apply only to the files named below. A rebuild can change the digest even if the label stays the same.</p>
+<p><strong>Filo-2.0.0-rc.25-Android.apk</strong> · 20.35 MiB</p>
+<pre class="hash"><code class="language-text">1c80d1cf526006b3c00eb556ca6e05cd36d05721ce6af4d93c30d9dc623d2f29
+</code></pre>
+<p><strong>Filo-2.0.0-rc.25-Windows-x64.zip</strong> · 5.28 MiB</p>
+<pre class="hash"><code class="language-text">75ca111e51f36bfb022c27687778f2b7877b5cdb537690bee9f918f73a260c19
+</code></pre>
+<p>The Android package is <code>dev.codexpocket.mobile</code>. Android SDK users can run <code>apksigner verify --print-certs Filo-2.0.0-rc.25-Android.apk</code> to check the signing certificate SHA-256 below. The certificate digest differs from the APK file digest.</p>
+<pre class="hash"><code class="language-text">6e1cbd9d790ba16b156bc12aa1b6b48ffa690a9e80dc17f4a26a577d29c5069a
+</code></pre></details>
+<h2 id="install">First installation</h2>
+<ol>
+<li><strong>Android</strong> — Open the verified APK on the phone and follow Android’s installer. Launch Filo and look for Offline demo at the top right. <a href="demo.html">Try the demo</a></li>
+<li><strong>Windows</strong> — Right-click the ZIP and choose Extract All. Use an empty folder. Check that <code>Pocket.exe</code> and <code>runtime</code> are together. Open <code>Pocket.exe</code> and look for Overview.</li>
+<li><strong>Both ready?</strong> <a href="start.html">Pair a single conversation</a> or <a href="remote.html">set up remote access</a>. Try read-only access first. You can allow replies later.</li>
+</ol>
+<h2 id="update">Upgrading from Pocket 2 or Filo</h2>
+<p>Both apps now use the black Filo icon with a folded white line. The Windows launcher remains <code>Pocket.exe</code> and the Antigravity automation still starts with <strong>Pocket</strong>. Keep existing data when updating.</p>
+<ol>
+<li>Check any pending send, creation or approval. Save important drafts separately. Note current permissions and temporary flags. If enabled, turn off Windows auto-connect and disable the Pocket connector under Automations in Antigravity.</li>
+<li>Exit the Windows app from the tray. Back up the old program folder. Extract the full ZIP to an empty folder and start it under the same Windows user. Run only one version. If the component moved, choose Agents → Update connector location and enable it again when you need follow-ups.</li>
+<li>Review sharing and each device’s permissions. Resume the connection. Install over Pocket 2 or Filo 2.x on Android. Do not uninstall first. Stop on a signing mismatch. The original Pocket 1.x has a different app identity.</li>
+<li>Check valid pairings in My computers. Review temporary sharing, agent wake-up, Windows auto-connect and Android keep-connected settings as needed. Avoid restoring stale permission files or forcing an Android downgrade.</li>
+</ol>
+<p>The ZIP includes a Chinese manual, data and permission notes, preview terms, feedback and security guidance, and <code>THIRD-PARTY-NOTICES.txt</code>. Follow the preview terms. Do not redistribute private builds. Individual component licenses still apply.</p>
+<p class="minilinks"><a href="start.html">Connect one thread</a><a href="help.html#pair">Troubleshooting</a><a href="privacy.html">Privacy</a></p>
+<div class="nextdoc"><a href="start.html"><span>Read next</span>Pair your PC<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a href="#main">Back to top ↑</a></div></article><aside class="rightdoc"><nav class="indexnav" aria-label="On this page"><h3>On this page</h3><a href="#files">Which files</a><a href="#verify">Verify the files</a><a href="#install">First install</a><a href="#update">Updates</a></nav></aside></main>
+<footer class="foot frame"><div class="byline"><img width="25" height="25" src="../../assets/filo.png" alt=""><b>Filo</b> by Weirshaw</div><div class="footlinks"><a href="start.html">Guide</a><a href="../../README.en.html">README</a><a href="privacy.html">Privacy</a><a href="help.html">Help</a><a href="../../SECURITY.en.html">Security</a></div></footer>
+</body></html>

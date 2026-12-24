@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="在家用同一网络，直接扫码配对就好。手机换成流量、热点或外面的 Wi-Fi，要用「远程连接」。先趁两台设备都在手边试一次。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; font-src 'none'; object-src 'none'; script-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Filo · 出门后也能接着看</title>
+<link rel="alternate" hreflang="zh-CN" href="remote.html"><link rel="alternate" hreflang="en" href="../en/remote.html">
+<link rel="icon" type="image/png" href="../../assets/filo.png">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body class="guide reader page-remote">
+<a href="#main" class="skip">跳到正文</a>
+<header class="masthead"><nav class="nav frame" aria-label="主菜单"><a href="../../../index.html" class="word"><img width="39" height="39" src="../../assets/filo.png" alt="">Filo</a><div class="navlinks"><a href="../../../index.html" class="nav0">产品主页</a><a href="start.html" class="nav1">使用指南</a><a href="../../README.html" class="nav2">README</a><a href="help.html" class="nav3">常见问题</a></div><a href="../en/remote.html" class="lang" hreflang="en"><svg class="actionicon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.6"/><path d="M2.5 12h19M12 2.4c-5.9 6-5.9 13.2 0 19.2 5.9-6 5.9-13.2 0-19.2Z"/></svg>English</a></nav></header>
+<main id="main" class="frame readgrid"><aside class="leftdoc"><nav class="toc" aria-label="指南目录"><h3>第一次用</h3><a href="demo.html">手机离线体验</a><a href="download.html">安装与更新</a><a href="start.html">第一次连接</a><h3>日常使用</h3><a href="agents.html">对话与智能体</a><a href="remote.html" class="sel" aria-current="page">远程连接</a><a href="privacy.html">数据与权限</a><h3>帮助</h3><a href="help.html">常见问题</a><a href="../../SECURITY.html">安全反馈</a></nav></aside><details class="drawer"><summary><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4q4-2 9 1 5-3 9-1v15q-5-2-9 1-4-3-9-1zM12 5v15"/></svg><span>指南目录</span><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div><nav class="toc" aria-label="指南目录"><h3>第一次用</h3><a href="demo.html">手机离线体验</a><a href="download.html">安装与更新</a><a href="start.html">第一次连接</a><h3>日常使用</h3><a href="agents.html">对话与智能体</a><a href="remote.html" class="sel" aria-current="page">远程连接</a><a href="privacy.html">数据与权限</a><h3>帮助</h3><a href="help.html">常见问题</a><a href="../../SECURITY.html">安全反馈</a></nav><nav class="indexnav" aria-label="这一页"><h3>这一页</h3><a href="#pc">登录 Tailscale</a><a href="#code">电脑出码</a><a href="#join">手机授权</a><a href="#test">切网确认</a><a href="#return">下次连接</a></nav></div></details><article class="prose bodycopy"><div class="crumb"><a href="../../../index.html">Filo</a><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>使用指南<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><b>远程连接</b></div><h1>出门后也能接着看</h1>
+<p class="lede">在家用同一网络，直接<a href="start.html#access">扫码配对</a>就好。手机换成流量、热点或外面的 Wi-Fi，要用「远程连接」。先趁两台设备都在手边试一次。</p>
+<p><strong>同网和远程是两份配对，各占一个位置。</strong> 切换电脑的连接模式会影响原来的连接。先核对正在发送、新建和审批的结果，保存重要草稿。</p>
+<h2 id="pc">1　电脑加入 Tailscale</h2>
+<p>在 Windows <a href="https://tailscale.com/download/windows">安装 Tailscale</a>，登录有权使用的私网。打开 Filo，选 <strong>远程连接</strong>。若还提示登录，在 Tailscale 中确认已连接，再回 Filo 按 F5 刷新。</p>
+<figure class="figure pc art-remote"><a aria-label="打开大图，电脑远程连接已选中，顶部提示登录 Tailscale。" class="snap zoom zoom-remote" href="../../assets/remote.png" rel="noopener" target="_blank"><img alt="电脑远程连接已选中，顶部提示登录 Tailscale。" decoding="async" height="736" loading="lazy" src="../../assets/remote.png" width="1765"/></a><figcaption>看到「登录电脑上的 Tailscale」时，先在电脑完成登录。手机一般不用另装 Tailscale。</figcaption></figure>
+
+<h2 id="code">2　电脑给手机出远程码</h2>
+<p>「远程连接」选中后，点 <strong>连接手机</strong>。只选要共享的智能体和对话。先只看时，取消续聊与审批，其他权限保持关闭。<a href="start.html#access">查看权限核对图</a></p>
+<figure class="figure pc art-remote-ready"><a aria-label="打开大图，远程连接就绪后，右上出现「连接手机」。" class="snap zoom zoom-remote-ready" href="../../assets/remote-ready.png" rel="noopener" target="_blank"><img alt="远程连接就绪后，右上出现「连接手机」。" decoding="async" height="707" loading="lazy" src="../../assets/remote-ready.png" width="1765"/></a><figcaption>右上角出现「连接手机」，就可以出码了。</figcaption></figure>
+<p>已有有效远程配对且地址未变，直接点「恢复连接」。不必为此删除同网配对或重新出码。</p>
+<h2 id="join">3　手机加入同一个私网</h2>
+<ol>
+<li>新手机点「扫码连接」。配过同网的手机在「… → 设置 → 我的电脑 → 添加电脑」中扫码。对比两端 8 位指纹，区分大小写。不一致立即取消。</li>
+<li>需要登录时点「授权私网并连接」。只在 Tailscale 官方页面给手机授权，选电脑所在的私网。已经授权的手机可能直接跳过此步。</li>
+<li>回到 Filo，再核对指纹，确认连接。若配对码超过 3 分钟，回电脑换码并重新核对，保留已有的私网授权。</li>
+</ol>
+<h2 id="test">4　换一张网验一下</h2>
+<p>让电脑留在原网络、保持唤醒，手机改用流量或另一部手机的移动热点。重新打开 Filo，等「正在同步」消失，再看原对话中是否出现电脑上<strong>刚更新的一句回复</strong>。</p>
+<p><strong>看得到新内容，才算这次远程同步成功。</strong> 如果只看到旧列表，先查电脑是否仍开着 Filo、当前是否为远程模式、两端是否在同一私网。电脑需要私网 IPv4 和设备 DNS 名称，访问策略须允许手机通过私网访问电脑的 TCP 4386。不需要开放公网端口。<a href="help.html#pair">连接排查</a></p>
+<h2 id="return">以后每次都要扫码吗？</h2>
+<p>有效配对会尝试自动恢复。成功同步后每个配对独立续期，电脑约每 12 小时至多写入一次。约 30 天没成功使用、被移除或身份失效时可能要重新配对。<strong>Tailscale 登录与 Filo 配对是两层授权</strong>，私网要求重登时按提示操作，先保留已有配对。</p>
+<ul>
+<li><strong>手机「保持连接」</strong> 默认关闭。远程配对后可在「… → 设置 → 连接方式」下开启，允许通知。它保留私网通道，会多耗电和流量。通知只说明通道服务在运行，不代表有新消息。后台不轮询任务，也不续期。手机重启、升级、系统回收或切换电脑后可能要手动再开。</li>
+<li><strong>电脑「登录 Windows 后自动连接」</strong> 默认关闭。确认远程共享范围后在连接总览核对并开启。便携版还需按「启动设置」给 <code>Pocket.exe</code> 添加登录启动快捷方式。修改授权后请重新核对。电脑需开机、唤醒、联网且 Filo 正在运行。</li>
+<li><strong>多台电脑</strong> 手机可保存最多 8 份连接，一次连接一台。每台电脑最多 8 个配对。不同私网共用一个手机内置登录位置，换账号可能需要重新授权。</li>
+</ul>
+<p><strong>重启后为什么只剩阅读？</strong> 退出 Windows 端会结束本次 Antigravity 共享和续聊。若已明确保存自动连接，下次可恢复选中对话的只读共享。其他情况需要重新选择对话。要发消息，再按<a href="agents.html#ag">组件和设备授权步骤</a>开启续聊。保持现有连接时可将 Filo 收起到托盘。</p>
+<p>私网可能使用加密中继。Tailscale 的服务、计划和组织策略单独适用，Personal 仅适用于符合条件的非商业使用。<a href="https://tailscale.com/terms">服务条款</a> · <a href="https://tailscale.com/pricing">计划</a> · <a href="https://tailscale.com/privacy-policy">隐私政策</a></p>
+<p class="minilinks"><a href="help.html">连不上电脑</a><a href="privacy.html#revoke">移除设备</a></p>
+<div class="nextdoc"><a href="help.html"><span>继续阅读</span>常见问题<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a href="#main">回到顶部 ↑</a></div></article><aside class="rightdoc"><nav class="indexnav" aria-label="这一页"><h3>这一页</h3><a href="#pc">登录 Tailscale</a><a href="#code">电脑出码</a><a href="#join">手机授权</a><a href="#test">切网确认</a><a href="#return">下次连接</a></nav></aside></main>
+<footer class="foot frame"><div class="byline"><img width="25" height="25" src="../../assets/filo.png" alt=""><b>Filo</b> by Weirshaw</div><div class="footlinks"><a href="start.html">使用指南</a><a href="../../README.html">README</a><a href="privacy.html">数据与权限</a><a href="help.html">常见问题</a><a href="../../SECURITY.html">安全反馈</a></div></footer>
+</body></html>

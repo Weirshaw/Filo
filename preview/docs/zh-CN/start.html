@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="先用只读权限连一次。手机和电脑能看到同一句最新回复，就连好了。想先在手机上看看界面，可以走离线示例。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; font-src 'none'; object-src 'none'; script-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Filo · 把电脑上的一条对话带到手机</title>
+<link rel="alternate" hreflang="zh-CN" href="start.html"><link rel="alternate" hreflang="en" href="../en/start.html">
+<link rel="icon" type="image/png" href="../../assets/filo.png">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body class="guide reader page-start">
+<a href="#main" class="skip">跳到正文</a>
+<header class="masthead"><nav class="nav frame" aria-label="主菜单"><a href="../../../index.html" class="word"><img width="39" height="39" src="../../assets/filo.png" alt="">Filo</a><div class="navlinks"><a href="../../../index.html" class="nav0">产品主页</a><a href="start.html" class="nav1" aria-current="page">使用指南</a><a href="../../README.html" class="nav2">README</a><a href="help.html" class="nav3">常见问题</a></div><a href="../en/start.html" class="lang" hreflang="en"><svg class="actionicon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.6"/><path d="M2.5 12h19M12 2.4c-5.9 6-5.9 13.2 0 19.2 5.9-6 5.9-13.2 0-19.2Z"/></svg>English</a></nav></header>
+<main id="main" class="frame readgrid"><aside class="leftdoc"><nav class="toc" aria-label="指南目录"><h3>第一次用</h3><a href="demo.html">手机离线体验</a><a href="download.html">安装与更新</a><a href="start.html" class="sel" aria-current="page">第一次连接</a><h3>日常使用</h3><a href="agents.html">对话与智能体</a><a href="remote.html">远程连接</a><a href="privacy.html">数据与权限</a><h3>帮助</h3><a href="help.html">常见问题</a><a href="../../SECURITY.html">安全反馈</a></nav></aside><details class="drawer"><summary><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4q4-2 9 1 5-3 9-1v15q-5-2-9 1-4-3-9-1zM12 5v15"/></svg><span>指南目录</span><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div><nav class="toc" aria-label="指南目录"><h3>第一次用</h3><a href="demo.html">手机离线体验</a><a href="download.html">安装与更新</a><a href="start.html" class="sel" aria-current="page">第一次连接</a><h3>日常使用</h3><a href="agents.html">对话与智能体</a><a href="remote.html">远程连接</a><a href="privacy.html">数据与权限</a><h3>帮助</h3><a href="help.html">常见问题</a><a href="../../SECURITY.html">安全反馈</a></nav><nav class="indexnav" aria-label="这一页"><h3>这一页</h3><a href="#prepare">开始前</a><a href="#network">电脑选好对话</a><a href="#access">只分享这一条</a><a href="#scan">手机扫码</a><a href="#match">核对回复</a><a href="#reply">开启续聊</a></nav></div></details><article class="prose bodycopy"><div class="crumb"><a href="../../../index.html">Filo</a><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>使用指南<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><b>第一次连接</b></div><h1>把电脑上的一条对话带到手机</h1>
+<p class="lede">先用只读权限连一次。手机和电脑能看到同一句最新回复，就连好了。想先在手机上看看界面，可以走<a href="demo.html">离线示例</a>。</p>
+<h2 id="prepare">准备好两台设备</h2>
+<ul>
+<li><strong>Windows 10 / 11 x64</strong>　用平时的 Windows 账号，完整解压预览包，保留 <code>runtime</code> 文件夹。双击 <strong><code>Pocket.exe</code></strong>，窗口会显示 Filo。</li>
+<li><strong>Android 11 及以上</strong>　需要 ARM64 和可用的系统 WebView。安装 APK 后打开 Filo，停在「连接你的电脑」。<a href="download.html">文件怎么选、怎么校验</a></li>
+<li><strong>网络</strong>　接入同一个可信局域网，电脑保持唤醒。同网无需 Tailscale。两端已经不在同一网络？请看<a href="remote.html">远程连接</a>。</li>
+</ul>
+<h2 id="network">1　电脑上选好原对话</h2>
+<p>先打开电脑上常用的智能体，挑一条你已经发过言、不含敏感内容的对话。记住它的项目、标题和最后一句回复。<strong>下面两种选一种就够了。</strong></p>
+<p><strong>用 Codex</strong>　Windows 版 Filo 能看到 Codex 就可以继续。没找到时，先在桌面登录 Codex，再回 Filo 点「智能体 → 重新检查 → 返回连接总览」。</p>
+<details class="agsteps"><summary>使用 Antigravity 时，先在电脑选对话<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24"><path d="M4 12h16M12 4v16"></path></svg></summary><p><strong>用 Google Antigravity</strong>　在 Filo 点「智能体 → 选择对话」。已经共享过就点「管理对话」。只勾这条，保持「允许续聊」关闭，点 <strong>只读共享 · 1</strong>。阅读无需安装组件。</p><figure class="figure pc art-shared"><a aria-label="打开大图，Windows 的 Antigravity 选择页。只选「准备影展开场短片」，允许续聊关闭。" class="snap zoom zoom-shared" href="../../assets/shared.png" rel="noopener" target="_blank"><img alt="Windows 的 Antigravity 选择页。只选「准备影展开场短片」，允许续聊关闭。" decoding="async" height="1188" loading="lazy" src="../../assets/shared.png" width="1690"/></a><figcaption>图中是 Antigravity。右上角显示已选 1 条，右下角是「只读共享」。</figcaption></figure></details>
+
+
+<h2 id="access">2　电脑上给这台手机授权</h2>
+<p>回到「连接总览」。选 <strong>同一网络</strong>，再点右上方的 <strong>连接手机</strong>。</p>
+<figure class="figure pc art-connect"><a aria-label="打开大图，同一网络在左下角，连接手机在右上角。" class="snap zoom zoom-connect" href="../../assets/connect.png" rel="noopener" target="_blank"><img alt="同一网络在左下角，连接手机在右上角。" decoding="async" height="705" loading="lazy" src="../../assets/connect.png" width="1800"/></a></figure>
+<p>勾选刚才的智能体，选 <strong>指定对话</strong>。搜标题，核对项目目录，勾选一条后点「完成选择」。</p>
+<figure class="figure pc art-target"><a aria-label="打开大图，标题下方写着项目目录，只有第一条对话被勾选。" class="snap zoom zoom-target" href="../../assets/target.png" rel="noopener" target="_blank"><img alt="标题下方写着项目目录，只有第一条对话被勾选。" decoding="async" height="587" loading="lazy" src="../../assets/target.png" width="1466"/></a><figcaption>同名时看标题下的目录。图中只勾选了第一条。</figcaption></figure>
+<p>可用的「允许续聊」「允许审批」通常已勾选。第一次只看，<strong>取消两项</strong>，检查「其他权限」未开启。</p>
+<figure class="figure pc art-read"><a aria-label="打开大图，指定对话只选了 1 条，允许续聊和允许审批两个复选框都为空，其他权限未开启。" class="snap zoom zoom-read" href="../../assets/read.png" rel="noopener" target="_blank"><img alt="指定对话只选了 1 条，允许续聊和允许审批两个复选框都为空，其他权限未开启。" decoding="async" height="423" loading="lazy" src="../../assets/read.png" width="995"/></a></figure>
+<p>点「核对权限」。确认页面写的是 <strong>1 条对话</strong> 和 <strong>仅读取</strong>，标题也对得上，再点「确认并生成二维码」。不一致时点「返回调整」。</p>
+<figure class="figure pc art-verify"><a aria-label="打开大图，Codex · 1 条对话。仅读取。确认并生成二维码在右下角。" class="snap zoom zoom-verify" href="../../assets/verify.png" rel="noopener" target="_blank"><img alt="Codex · 1 条对话。仅读取。确认并生成二维码在右下角。" decoding="async" height="723" loading="lazy" src="../../assets/verify.png" width="1470"/></a></figure>
+<p>配对码限用一次，最长 3 分钟。让电脑扫码窗口保持展开，最小化或关闭都会使码失效。请勿转发。配图使用示例数据，请扫自己电脑上的码。</p>
+<h2 id="scan">3　手机扫码，核对指纹</h2>
+<p>在手机点 <strong>扫码连接</strong>，按需允许相机，对准自己电脑上的二维码。已连接其他电脑时，从「… → 设置 → 我的电脑 → 添加电脑」进入。</p>
+<figure class="figure phone art-scanner"><a aria-label="打开大图，手机的「扫码连接」按钮。" class="snap zoom zoom-scanner" href="../../assets/scanner.png" rel="noopener" target="_blank"><img alt="手机的「扫码连接」按钮。" decoding="async" height="310" loading="lazy" src="../../assets/scanner.png" width="668"/></a></figure>
+<p>逐位比对两端的 <strong>8 位身份指纹</strong>，区分大小写。完全相同才点 <strong>确认连接</strong>。有一位不同就取消，先检查设备和网络。</p><section aria-label="核对示例" class="comparing"><h3>核对示例</h3><div><div class="paircase case0"><div class="twoval"><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24"><rect height="13" rx="2.3" width="18" x="3" y="3.5"></rect><path d="M12 16.5v4M7 20.7h10"></path></svg><samp><span class="sr-only">电脑 </span>F7A3C91<b>D</b></samp><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24"><rect height="20" rx="3" width="12" x="6" y="2"></rect><path d="M10.5 18.5h3"></path></svg><samp><span class="sr-only">手机 </span>F7A3C91<b>D</b></samp></div><div><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.25" viewbox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"></path></svg>一致，可以继续</div></div><div class="paircase case1"><div class="twoval"><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24"><rect height="13" rx="2.3" width="18" x="3" y="3.5"></rect><path d="M12 16.5v4M7 20.7h10"></path></svg><samp><span class="sr-only">电脑 </span>F7A3C91<b>D</b></samp><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24"><rect height="20" rx="3" width="12" x="6" y="2"></rect><path d="M10.5 18.5h3"></path></svg><samp><span class="sr-only">手机 </span>F7A3C91<b>B</b></samp></div><div><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.25" viewbox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"></path></svg>不一致，取消</div></div></div><p>以上指纹为虚构示例。配对时，请比对自己两台设备显示的 8 位字符。</p></section>
+<h2 id="match">4　对上同一句回复</h2>
+<p>回到手机列表，点刚才的智能体。找到同一个项目和标题，打开它，核对最后一句话。例如下面这条「沿岸影展」对话，右下角写着「只读」。</p>
+<figure class="figure phone art-pair-result"><a aria-label="打开大图，Codex 里的「准备影展开场短片」显示只读。" class="snap zoom zoom-pair-result" href="../../assets/pair-result.png" rel="noopener" target="_blank"><img alt="Codex 里的「准备影展开场短片」显示只读。" decoding="async" height="432" loading="lazy" src="../../assets/pair-result.png" width="1122"/></a></figure>
+<p><strong>只想看进度，可以到这里停下。</strong> 列表为空时，先清空搜索，回「全部」，再看电脑的全局共享和这台手机的授权。<a href="help.html">找不到对话或连不上</a></p>
+<h2 id="reply">想接着聊，再开续聊</h2>
+<ol>
+<li><strong>仅 Antigravity</strong>　<a href="agents.html#ag">先启用「Pocket 连接」，为选中的对话打开续聊</a>。用 Codex 可以直接看下一步。</li>
+<li>在 Windows 打开「配对设备」，找到刚才那台手机，点「权限」。只勾选「允许续聊」，点「核对权限 → 确认修改」。保留原配对，审批和文件权限可以继续关闭。</li>
+<li>手机等同步完成，核对原对话后，<strong>只发一次</strong>。「原对话已收到」说明消息已经送达，等新回复才知道结果。若仍在排队或回执不明，先回电脑核对。</li>
+</ol>
+<figure class="figure pc art-send"><a aria-label="打开大图，允许续聊已勾选，审批和其他权限仍关闭。" class="snap zoom zoom-send" href="../../assets/send.png" rel="noopener" target="_blank"><img alt="允许续聊已勾选，审批和其他权限仍关闭。" decoding="async" height="490" loading="lazy" src="../../assets/send.png" width="987"/></a><figcaption>图中只给这条 Codex 对话开了续聊。真实消息可能让智能体修改文件或消耗额度。只读期间写的草稿要自己点发送。</figcaption></figure>
+
+<p>下次打开手机会尝试恢复有效配对。可把 Windows 端收起到托盘，让电脑保持唤醒和联网。只想暂停连接，请在电脑点「停止连接」。</p>
+<p class="minilinks"><a href="remote.html">出门前设置远程连接</a><a href="privacy.html">管理权限</a><a href="help.html">常见问题</a></p>
+<div class="nextdoc"><a href="agents.html"><span>继续阅读</span>对话与智能体<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a href="#main">回到顶部 ↑</a></div></article><aside class="rightdoc"><nav class="indexnav" aria-label="这一页"><h3>这一页</h3><a href="#prepare">开始前</a><a href="#network">电脑选好对话</a><a href="#access">只分享这一条</a><a href="#scan">手机扫码</a><a href="#match">核对回复</a><a href="#reply">开启续聊</a></nav></aside></main>
+<footer class="foot frame"><div class="byline"><img width="25" height="25" src="../../assets/filo.png" alt=""><b>Filo</b> by Weirshaw</div><div class="footlinks"><a href="../../README.html">README</a><a href="privacy.html">数据与权限</a><a href="help.html">常见问题</a><a href="../../SECURITY.html">安全反馈</a></div></footer>
+</body></html>
