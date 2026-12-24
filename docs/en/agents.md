@@ -4,8 +4,6 @@
 
 Windows sets the sharing scope first, then assigns access to each phone or tablet. The phone shows actions that the selected agent supports within that scope. Filters, search and pins only change what you see.
 
-*This guide shows English labels for the Chinese-language preview.*
-
 ## Find what needs you
 
 - Open **All** to see both agents or tap a single agent. Under …, Recent threads puts approvals first. Group by project keeps project order and shows counts even when collapsed. A colored dot identifies the project. For duplicate names, check the PC, agent and folder.

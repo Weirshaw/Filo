@@ -1,13 +1,13 @@
 [Filo 首页](../../README.md) · [English](../en/start.md) · [安装与校验](download.md)
 
-# 把电脑上的一条对话带到手机
+# 让手机连上电脑
 
 先用只读权限连一次。手机和电脑能看到同一句最新回复，就连好了。想先在手机上看看界面，可以走[离线示例](demo.md)。
 
 ## 准备好两台设备
 
-- **Windows 10 / 11 x64**　用平时的 Windows 账号，完整解压预览包，保留 `runtime` 文件夹。双击 **`Pocket.exe`**，窗口会显示 Filo。
-- **Android 11 及以上**　需要 ARM64 和可用的系统 WebView。安装 APK 后打开 Filo，停在「连接你的电脑」。[文件怎么选、怎么校验](download.md)
+- **Windows 10 / 11 x64**　用平时的 Windows 账号，完整解压 Windows 版，保留 `runtime` 文件夹。双击 **`Pocket.exe`**，窗口会显示 Filo。
+- **Android 11 及以上**　需要 ARM64 和可用的系统 WebView。安装 APK 后打开 Filo，停在「连接你的电脑」。[安装与校验](download.md)
 - **网络**　接入同一个可信局域网，电脑保持唤醒。同网无需 Tailscale。两端已经不在同一网络？请看[远程连接](remote.md)。
 
 ## 1　电脑上选好原对话

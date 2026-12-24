@@ -2,12 +2,12 @@
 
 # Pair your PC and phone
 
-Start with read-only access. When the latest reply matches on both screens, you’re connected. If you only have the phone, [try the offline demo](demo.md) first. The preview runs in Chinese. The illustrations here use English labels.
+Start with read-only access. When the latest reply matches on both screens, you’re connected. If you only have the phone, [try the offline demo](demo.md) first. The illustrations translate the apps’ Chinese labels into English.
 
 ## Get both devices ready
 
-- **Windows 10 or 11, x64** — Extract the entire preview ZIP, including the `runtime` folder. Open **`Pocket.exe`** as your usual Windows user. The window says Filo.
-- **Android 11 or later** — Use an ARM64 device with a working system WebView. Install the APK. Open Filo and stay on the **Connect your PC** screen. [Choose and verify your files](download.md)
+- **Windows 10 or 11, x64** — Extract the entire Windows ZIP, including the `runtime` folder. Open **`Pocket.exe`** as your usual Windows user. The window says Filo.
+- **Android 11 or later** — Use an ARM64 device with a working system WebView. Install the APK. Open Filo and stay on the **Connect your PC** screen. [Install and verify](download.md)
 - **Network** — Join the same trusted local network. Keep the PC awake. Local use works without Tailscale. On separate networks? [Set up remote access](remote.md).
 
 ## 1. PC · Pick a thread

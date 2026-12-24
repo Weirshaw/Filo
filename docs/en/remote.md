@@ -6,8 +6,6 @@ On the same trusted network, [pair directly](start.md). For mobile data, another
 
 **Local and remote access use separate pairings and two slots.** Switching modes on the PC can interrupt an active connection. Save important drafts and check pending sends, approvals and new conversations first.
 
-*This guide shows English labels for the Chinese-language preview.*
-
 ## 1. PC · Join Tailscale
 
 [Install Tailscale for Windows](https://tailscale.com/download/windows). Sign in to a network you’re allowed to use. Choose **Remote** in Filo. If Filo still asks for sign-in, check Tailscale on the PC and press F5 in Filo.

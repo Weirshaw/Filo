@@ -4,8 +4,6 @@
 
 The agent continues working in its original project on the PC. Filo transfers authorized content to the phone so you can read it there. Read-only access can still reveal paths, commands, code or sensitive text already in the thread.
 
-*This guide shows English labels for the Chinese-language preview.*
-
 ## Start with a narrow scope
 
 1. Check global sharing in Agents on Windows. Codex sharing starts enabled. Antigravity requires an explicit selection.

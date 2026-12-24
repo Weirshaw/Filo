@@ -2,13 +2,9 @@
 
 # Where did you get stuck?
 
-Keep your pairing and drafts. **If a send, creation or approval has an uncertain result, check the original thread on the PC before trying again.**
-
-*This guide shows English labels for the Chinese-language preview.*
+Keep your pairing and drafts. **If you’re unsure whether a message, new thread or approval went through, check your PC before trying again.**
 
 ## Installation and pairing
-
-**I downloaded Source code but can’t find the app.** GitHub archives the documentation repository. See [files and verification](download.md). If no public APK and Windows ZIP are available, wait for the release. Avoid unofficial mirrors.
 
 **I only see Pocket.exe.** This is Filo’s Windows launcher. Extract the entire ZIP and keep the `runtime` folder beside it. The Windows build has no publisher signature. If Windows flags a risk, stop and verify the source. Leave security protections enabled.
 

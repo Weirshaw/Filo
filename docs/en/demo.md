@@ -4,11 +4,9 @@
 
 Explore a film project in the offline demo. The conversations and files are fictional. You can try an approval or send a reply here without contacting a PC or using a model.
 
-*This guide shows English labels for the Chinese-language preview.*
-
 ## 1. Open the demo
 
-All you need is the Android preview. On the **Connect your PC** screen, tap **Offline demo** at the top right. Already paired? Go to … → Settings → Offline demo to keep your current connection.
+On the **Connect your PC** screen, tap **Offline demo** at the top right. Already paired? Go to … → Settings → Offline demo to keep your current connection.
 
 <a href="../../assets/offline-en.png"><img src="../../assets/offline-en.png" width="366" alt="The offline demo is at the top right."></a>
 
