@@ -1,16 +1,26 @@
 [Filo home](../../README.en.md) · [Chinese](../zh-CN/privacy.md) · [Report a security concern](../../SECURITY.en.md)
 
-# What does sharing a conversation expose?
+# What can my phone see and do?
 
-The agent continues working in its original project on the PC. Filo transfers authorized content to the phone so you can read it there. Read-only access can still reveal paths, commands, code or sensitive text already in the thread.
+New pairings include **all shared conversations** from Codex and Antigravity, including earlier messages and new threads as they appear. **Allow replies** and **Allow approvals** are on by default. You decide on each request. Filo never approves a request for you.
 
-## Start with a narrow scope
+## Change access for one device
 
-1. Check global sharing in Agents on Windows. Codex sharing starts enabled. Antigravity requires an explicit selection.
-2. Select sources for this device. Start with Selected threads. All shared can include future content. Older devices without individual settings may inherit the global scope. Review each device before expanding access.
-3. For reading only, clear Allow replies and Allow approvals. Leave other actions off. With replies enabled, an agent can use tools, edit files or spend credits under its existing permissions. Disabling uploads and downloads does not prevent an authorized agent from changing a project. Use a separate work environment for strict isolation.
+Before pairing, adjust access in **Connect phone** on Windows. After pairing, open **Paired devices**, find the phone and click **Access**. If the same phone has a local and a remote pairing, change each one separately.
 
-<a href="../../assets/read-en.png"><img src="../../assets/read-en.png" width="397" alt="Both follow-ups and approvals are clear for read-only access."></a>
+- **Share less.** For either agent, switch from **All shared** to **Projects** or **Selected threads**. A Codex project includes future threads in the same folder. An Antigravity project includes only the threads selected at that time.
+- **Make the phone read-only.** Clear both **Allow replies** and **Allow approvals**. Leave **More access** off. Replies and approvals are independent, so turning off one leaves the other unchanged.
+- **Save your changes.** Click **Review access → Confirm changes** and let your phone sync. You can keep the existing pairing. Filters on your phone only change what appears in the list.
+
+<a href="../../assets/read-en.png"><img src="../../assets/read-en.png" width="397" alt="An example after limiting access to one thread and clearing replies and approvals."></a>
+
+*This example shows a phone you’ve switched to read-only access.*
+
+To restrict all your devices at once, change sharing under **Agents** on Windows. Each device stays within the limits you set there.
+
+Antigravity text replies require the [Pocket connector](agents.md#allow-text-follow-ups-in-antigravity) to be online. It can’t send approval decisions back to Antigravity. Filo can handle some Codex command and file change requests. Review other prompts in the original app.
+
+Even a read-only phone can see paths, commands, code and sensitive text in the conversation. A reply can prompt the agent to use credits, run tools or modify files. Turning off uploads and downloads only limits file transfers. The agent keeps its existing permissions. Use a separate workspace if you need strict isolation.
 
 ## Where data goes
 

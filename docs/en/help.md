@@ -16,15 +16,17 @@ Keep your pairing and drafts. **If you’re unsure whether a message, new thread
 
 ## Conversations and controls
 
-**I can’t find my thread.** Check My computers, return to All, then clear search and filters. Check Agents on the PC and Paired devices → Access. Select Antigravity conversations manually. An empty thread may need its first message on the desktop.
+**I can’t find my thread.** Select the right PC in My computers, switch to All and clear search and filters. New pairings include all available conversations from both agents. For an older thread, scroll down and load earlier conversations before searching. Check Agents and Paired devices → Access on Windows. An empty thread may need its first message on the desktop.
 
 **The list is visible but replies look stale.** Syncing or Not yet updated can mean you still see old content. Each agent refreshes separately. Wait for that source. The keep-connected notification does not confirm new replies.
 
-**I can read but can’t send or start a thread.** Open … → Settings → This device’s access. Follow-ups, approvals, creation and files have different controls. For individual threads only, create on the PC and share that thread. [Check agent requirements](agents.md).
+**I can read but can’t send or start a thread.** Check … → Settings → This device’s access. Replies are enabled by default on a new pairing. For Antigravity, also [check the connector](agents.md#allow-text-follow-ups-in-antigravity). Starting a thread requires a separate permission. [Check the requirements](agents.md)
 
-**A message is queued, submitted or awaiting a receipt.** Open the original thread on the PC for desktop queues. A component receipt does not mean the task finished. Check earlier messages, tasks and results first. Codex automatic wake-up is off by default and needs both global and device access.
+**A message is queued or its status is unclear.** Check the thread on your PC before you send it again. Submitted means the connector received the message. Work may still be running. Automatic wake-up for Codex is off by default and requires permission on the PC and for this device.
 
-**An approval, usage figure or model name is missing.** Only eligible Codex requests handled by Filo and authorized for this device appear. Review Antigravity prompts on the PC. Filo may omit uncertain account or model details. Unknown usage does not mean zero remaining.
+**Why don’t I see a request when approvals are on?** You decide on each request Filo can handle. Codex can send some command and file change requests. The Antigravity connector can’t send approval decisions back, so use Antigravity for those. If a model or balance is unknown, check your account on the PC.
+
+**New Antigravity threads stopped appearing.** If Filo can’t confirm that a thread was created from your phone, older threads stay visible while new ones are held back. Check Antigravity before trying again. On Windows, go to Agents and confirm the outcome. Future conversations will appear automatically. To share a thread from the gap, select it on the PC.
 
 **The keyboard is missing.** Keep your draft and tap the field again. If prompted, try Retry once. If necessary, choose Switch input method. Some keyboards report visibility incorrectly and retrying may not restore them. Keep app data intact.
 

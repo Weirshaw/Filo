@@ -17,11 +17,13 @@ You ask Codex to run the tests before you leave your desk. On the way home, you 
 
 ## Quick start
 
-Sign in to Codex or Google Antigravity on your Windows PC. [Install Filo](docs/en/download.md) on both devices and connect them to the same trusted network.
+Sign in to Codex or Google Antigravity on Windows. [Install Filo](docs/en/download.md) on your PC and Android phone and connect them to the same trusted network.
 
-1. **Choose a thread on your PC.** Open `Pocket.exe` to start Filo. If you use Antigravity, first choose what to share under **Agents**. From **Overview**, select **Same network → Connect phone**. Pick your agent and choose one conversation under **Selected threads**.
-2. **Choose what your phone can do.** Turn on **Allow replies** to keep chatting. For Antigravity, [enable the connector](docs/en/agents.md#allow-text-follow-ups-in-antigravity) too. For read-only access, clear replies and approvals and leave the other permissions off. Review your choices and generate the QR code.
-3. **Scan the code.** In Filo on Android, tap **Scan to connect**. Confirm only if all eight fingerprint characters match. Open the thread on your phone. If the latest reply matches the one on your PC, you’re connected.
+1. **Open Filo on Windows.** Run `Pocket.exe` and choose **Same network → Connect phone**.
+2. **Review access and generate a code.** Both agents start with **All shared**, so you can read existing and future conversations. **Allow replies** and **Allow approvals** are checked.
+3. **Scan and pick up a conversation.** Tap **Scan to connect** on your phone. Confirm only if all eight fingerprint characters match. Before replying in Antigravity, [enable the Pocket connector](docs/en/agents.md#allow-text-follow-ups-in-antigravity) on your PC.
+
+You decide on each request. Want to share just a few threads? Open **Paired devices → Access** on Windows. No need to pair again.
 
 [Illustrated setup guide](docs/en/start.md) · [Just have your phone? Try the offline demo](docs/en/demo.md)
 
@@ -31,9 +33,9 @@ Looking for a file in a long thread? Tap the folder in the top right and choose 
 
 | Action | Codex | Google Antigravity |
 | --- | --- | --- |
-| Continue a thread | Turn on **Allow replies** for this phone | Enable the Pocket connector and allow text replies for both the shared threads and this phone |
-| Review requests | With approvals enabled, review eligible commands and file changes that Filo receives | Review on your PC |
-| Check results | Download access lets you preview supported images or save files. Git changes require project access and a separate permission | Read replies on your phone and open files on your PC |
+| Continue a thread | On by default | Text replies are on by default and need the Pocket connector running |
+| Review requests | Decide on each eligible command or file change that Filo receives | Review in Antigravity. Its connector can’t pass a decision back from Filo |
+| Check results | Grant download access to preview supported images or save files. Git diffs require project access and Git permission | Read replies on your phone and open files on your PC |
 | Start a thread | With permission, start a thread in a project you’ve shared | With permission, use the connector’s dedicated project only |
 
 [Compare features and permissions](docs/en/agents.md) · [How Filo handles your data](docs/en/privacy.md)

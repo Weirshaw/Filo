@@ -26,7 +26,7 @@ Match each filename and its full 64-character hash. Letter case does not matter.
 
 1. **Android** — Open the verified APK on the phone and follow Android’s instructions. Launch Filo and stay on **Connect your PC**.
 2. **Windows** — Right-click the ZIP and choose **Extract All**. Use a new folder. Keep `Pocket.exe` and `runtime` together. Double-click `Pocket.exe` to open Filo.
-3. **Pair** — Start with read-only access to one thread. Compare the title and latest reply on both devices before enabling replies.
+3. **Pair** — On Windows, click **Connect phone**. All shared Codex and Antigravity conversations, replies and individual approvals are selected by default. Review access, generate the QR code and scan it with Filo on your phone.
 
 [Pair on the same network](start.md) · [Connect across networks](remote.md)
 
@@ -36,6 +36,6 @@ Match each filename and its full 64-character hash. Letter case does not matter.
 2. Quit the old app from the system tray and back up its folder. Extract the new copy into a separate empty folder. Open it as the same Windows user. Run only one copy at a time.
 3. If you moved the connector, choose **Agents → Update component location**. Check the shared threads and each device’s permissions before restoring the connection or enabling the connector.
 4. On Android, update Pocket 2 or Filo 2.x in place. Keep the app installed. If Android reports a signing mismatch, stop. Pocket 1.x uses a different app identity.
-5. Check your existing pairings in **My computers**. Review temporary shares, thread wake-up, automatic connection on Windows and Keep connected on Android. Avoid restoring outdated access records or forcing a downgrade.
+5. Check your pairings under **My computers**. Review sharing and reply settings, automatic wake-up, connection at sign-in and Keep connected on Android. Avoid restoring outdated access records or forcing a downgrade.
 
 [Troubleshooting](help.md) · [Device permissions](privacy.md)

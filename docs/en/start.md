@@ -2,72 +2,60 @@
 
 # Pair your PC and phone
 
-Start with read-only access. When the latest reply matches on both screens, you’re connected. If you only have the phone, [try the offline demo](demo.md) first. The illustrations translate the apps’ Chinese labels into English.
+Scan a code from your PC to pick up your conversations. Filo includes all available threads from both Codex and Antigravity by default, so you can skip the thread picker. Just have your phone? [Try the offline demo](demo.md).
 
 ## Get both devices ready
 
-- **Windows 10 or 11, x64** — Extract the entire Windows ZIP, including the `runtime` folder. Open **`Pocket.exe`** as your usual Windows user. The window says Filo.
-- **Android 11 or later** — Use an ARM64 device with a working system WebView. Install the APK. Open Filo and stay on the **Connect your PC** screen. [Install and verify](download.md)
-- **Network** — Join the same trusted local network. Keep the PC awake. Local use works without Tailscale. On separate networks? [Set up remote access](remote.md).
+- **Windows 10 or 11, x64** — Sign in to Codex or Google Antigravity as usual. You only need one. Unzip Filo and keep the `runtime` folder next to the executable.
+- **Android 11 or later** — Use an ARM64 device with a working system WebView. Open Filo and stay on **Connect your PC**. [Install and verify](download.md)
+- **Network** — Connect both devices to the same trusted network and keep your PC awake. Local pairing works without Tailscale. On cellular data or another Wi-Fi network? [Set up remote access](remote.md).
 
-## 1. PC · Pick a thread
+The apps use Chinese. The illustrations show the same controls in English.
 
-Open a conversation in which you’ve already sent a message. Avoid sensitive projects. Note the project, title and latest reply. **You only need one of the following agents.**
+## 1. Connect a phone from Windows
 
-**Codex** — If Codex appears in Overview, skip to step 2. Otherwise sign in to Codex on your PC, then in Filo select Agents → Check again → Back to Overview.
+Open **`Pocket.exe`** to start Filo. In **Overview**, choose **Same network**, then click **Connect phone** in the top right.
 
-**Google Antigravity** — In Filo, open Agents → Choose threads or Manage threads. Select one thread. Turn off **Allow replies** and click **Share read-only · 1** at the bottom right. Reading works without installing the component.
+<a href="../../assets/connect-en.png"><img src="../../assets/connect-en.png" width="700" alt="The Windows overview with Same network selected and Connect phone in the top right."></a>
 
-<a href="../../assets/shared-en.png"><img src="../../assets/shared-en.png" width="641" alt="Antigravity on Windows with one thread selected and follow-ups off."></a>
+## 2. Review access and generate the QR code
 
-*Check the count at the top right before sharing.*
+Codex and Antigravity both start with **All shared**. Your phone can read existing conversations and new ones as they appear. Uncheck an agent to leave it out. Any limits you’ve already set on the PC still apply.
 
-## 2. PC · Set access for this phone
+<a href="../../assets/defaults-en.png"><img src="../../assets/defaults-en.png" width="619" alt="A new pairing includes all available Codex and Antigravity threads with replies and approvals enabled."></a>
 
-Return to Overview. Choose **Same network**, then **Connect phone** at the top right.
+- **Allow replies** lets you follow up in the original thread. For Antigravity, keep the [Pocket connector](agents.md#allow-text-follow-ups-in-antigravity) online. You can read messages without it.
+- **Allow approvals** lets you decide on individual requests. Filo never approves automatically. You can review eligible Codex requests that reach Filo. For now, review Antigravity requests in Antigravity itself.
+- **More access** keeps actions like starting a thread, transferring files and viewing Git changes off until you enable them.
 
-<a href="../../assets/connect-en.png"><img src="../../assets/connect-en.png" width="700" alt="Same network at the lower left, Connect phone at the upper right."></a>
+If this is the access you want, select **Review access → Create QR code**. You can [limit access](privacy.md) to one project or make the phone read-only now or after pairing.
 
-Select the agent, then **Selected threads**. Search for the title, check its folder, select the thread and click **Done**.
+The code works once and expires after three minutes. Keep the window open. Closing or minimizing it invalidates the code. Only scan a code from your own PC and keep it private.
 
-<a href="../../assets/target-en.png"><img src="../../assets/target-en.png" width="580" alt="The first thread is checked. Its project folder is shown just below the title."></a>
+## 3. Scan and compare fingerprints
 
-For read-only access, clear **Allow replies** and **Allow approvals** if selected. Leave **More access** off.
+Tap **Scan to connect**, allow camera access when prompted and scan the code on your PC. Already paired with another computer? Go to **… → Settings → My computers → Add computer**.
 
-<a href="../../assets/read-en.png"><img src="../../assets/read-en.png" width="406" alt="One thread. Both checkboxes are clear and other permissions are off."></a>
+<a href="../../assets/scanner-en.png"><img src="../../assets/scanner-en.png" width="348" alt="Scan to connect on the Android connection screen."></a>
 
-Click **Review access**. Check the title and look for **1 thread** and **Read only**. If everything matches, select **Create QR code**. Otherwise, choose **Change**.
+Compare **all eight fingerprint characters** on both devices, including case. Tap **Confirm** only on an exact match. Otherwise cancel and check your devices and network.
 
-<a href="../../assets/verify-en.png"><img src="../../assets/verify-en.png" width="588" alt="One read-only Codex thread. Confirm and generate the QR code at the bottom right."></a>
+## 4. Open a familiar conversation
 
-The single-use code lasts up to three minutes. Closing or minimizing the window invalidates it. Keep it private. The pictures use sample data. Scan only the code on your own PC.
+On your phone, choose **All**, **Codex** or **Antigravity**. Open a familiar thread and check that the project, title and latest reply match what you see on your PC.
 
-## 3. Phone · Scan and compare
+<a href="../../assets/task-en.png"><img src="../../assets/task-en.png" width="390" alt="A sample conversation about a festival opener with three pending requests."></a>
 
-Tap **Scan to connect**, grant camera access when prompted and scan the code on your PC. If you already have a connection, go to … → Settings → My computers → Add computer.
+Your most recent threads appear first. Scroll to the bottom and choose earlier Codex or Antigravity conversations to load more. Search covers the threads you’ve loaded. [Troubleshoot a connection](help.md)
 
-<a href="../../assets/scanner-en.png"><img src="../../assets/scanner-en.png" width="348" alt="Scan to connect on the phone."></a>
+## Send a reply or adjust access
 
-Compare **all eight fingerprint characters** on both devices, including case. Tap **Confirm** only on an exact match. Otherwise cancel and check the devices and network.
+Type your message and tap Send once. **Received in thread** means it arrived. If it stays queued or the delivery status is unclear, check the original conversation on your PC before sending again.
 
-## 4. Find the same reply
+If you see **Read only**, open **Paired devices → Access** on your PC and check that replies are enabled for this phone. For Antigravity, also check the [Pocket connector](agents.md#allow-text-follow-ups-in-antigravity). Let the phone sync. You don’t need to pair again, and saved drafts stay put until you send them.
 
-Select the agent on your phone. Find the same project and title, then compare the latest reply. In the example below, **Read only** appears at the lower right.
+<a href="../../assets/allow-en.png"><img src="../../assets/allow-en.png" width="211" alt="Access and Remove next to a paired device on Windows."></a>
 
-<a href="../../assets/pair-result-en.png"><img src="../../assets/pair-result-en.png" width="387" alt="The selected film project in Codex is marked read-only."></a>
+Keep your PC awake and online. You can minimize Filo to the system tray. The next time you open Filo on your phone it will try to reconnect.
 
-**You can stop here if you just want to read.** Empty list? Clear search, switch to All, and check both the PC’s sharing scope and this phone’s access. [Troubleshoot the connection](help.md)
-
-## Ready to reply?
-
-1. **Antigravity only** — First [enable the Pocket connector and allow replies for the shared threads](agents.md). For Codex, skip to step 2.
-2. On Windows, open **Paired devices → Access** for this phone. Turn on **Allow replies**. Keep approvals and file access off. Select **Review access → Confirm changes**. Your existing pairing stays in place.
-3. Wait for sync. Verify the thread and **send once**. “Received in thread” means the message reached the thread. Look for a new reply to see what happened. If a receipt is unclear or the task is queued, check the PC first.
-
-<a href="../../assets/send-en.png"><img src="../../assets/send-en.png" width="400" alt="Follow-ups are on. Approvals and other permissions remain off."></a>
-
-*Only follow-ups are enabled for this Codex thread. Live messages can change files or use credits. Send any read-only drafts manually.*
-
-Filo will try to restore a valid pairing next time. Minimize the Windows app to the tray and keep the PC awake and online. To pause access, click Stop on the PC.
-
-[Set up remote access](remote.md) · [Manage access](privacy.md) · [Get help](help.md)
+[Set up remote access](remote.md) · [Manage access](privacy.md) · [Troubleshooting](help.md)

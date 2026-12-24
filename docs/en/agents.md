@@ -2,7 +2,7 @@
 
 # Conversations, results and controls
 
-Windows sets the sharing scope first, then assigns access to each phone or tablet. The phone shows actions that the selected agent supports within that scope. Filters, search and pins only change what you see.
+New pairings include all available Codex and Antigravity threads. On Windows you can limit access for each phone or tablet. Search, filters and pins only change what you see.
 
 ## Find what needs you
 
@@ -36,30 +36,32 @@ A pairing can hold 12 markers. Each expires after 12 hours. Minimizing to the tr
 
 ## Choose permissions on Windows
 
-Open **Paired devices → Access**. New pairings start with no agents selected. Filo preselects **Allow replies** and **Allow approvals** where available after you choose a source. Other actions are opt-in. For read-only access, clear both and check that all other actions are off.
+For a new pairing, both agents start with **All shared**, **Allow replies** and **Allow approvals** selected. You decide on each request that reaches Filo. Other actions are off. To change one device, open **Paired devices → Access**. For read-only access, clear both options and leave the other actions off.
 
 | Action | Codex | Google Antigravity |
 | --- | --- | --- |
-| History | Selected threads, selected projects or everything shareable. A project matches an exact folder, excluding subfolders | Select threads on the PC first. Project scope records the selected threads at that time. Add new ones explicitly |
-| Follow up | Turn on **Allow replies**. If a message stays queued, check the thread on your PC | Text only. Requires the online component and both global and device permission |
-| Review | With **Allow approvals**, review eligible command and file requests that Filo is handling on your PC | Review on the PC |
+| History | All shared by default, including new threads. To narrow access, choose threads or exact project folders | All shared by default, including new threads. Limiting access to a project includes only the threads you select at that time |
+| Follow up | On by default. If a message stays queued, check the original thread on your PC | On by default. Text replies need the Pocket connector online |
+| Review | On by default. Decide on each eligible command or file change that Filo receives | The permission is on by default. The connector cannot pass your decision back, so review in Antigravity |
 | Images, files and Git | Separate upload, download and Git permissions. Git needs a scope broader than individual conversations. Image previews support eligible PNG, JPEG and WebP files | Read text here. Handle files on the PC |
 | Models | Turn on **Choose model** to see models and reasoning options available on your PC. The desktop app controls queued turns | Choose a tier when supported and permitted. Antigravity assigns the model |
 | Usage | Turn on **View usage**. When the account is known, Filo can show limits, reset times and credits | Reliable usage data is unavailable. Unknown does not mean zero |
 
 ## Review a Codex request
 
-Open the request above the composer. Review the folder, command or proposed file changes and the effect of the decision before confirming. Declining one request and interrupting the turn have different effects. If something changes or the connection drops, check on the PC. The plan prompt in the demo is illustrative.
+Open the request above the message box. Check the working folder, the command or proposed file changes and what each option does. Choose an option and confirm. Declining a request and stopping the entire turn have different effects. If a request changes or the connection drops, check your PC. The plan prompt in the offline demo is an example.
 
 <a href="../../assets/approval-en.png"><img src="../../assets/approval-en.png" width="390" alt="A sample Codex prompt to allow a single copy or decline it."></a>
 
 ## Allow text follow-ups in Antigravity
 
-1. Keep Antigravity running and signed in under the same Windows user. In Filo, select Agents → Install connector. Read and confirm.
-2. In Antigravity, open **Automations** and enable the entry starting with **Pocket**. Refresh Filo and check the component is ready.
-3. Under **Agents**, click **Choose threads** or **Manage threads**. Pick the threads and use **Selected only** to check the list. Turn on **Allow replies** and confirm. This applies to every selected thread. You also need to grant access to the phone in **Paired devices → Access**.
+New pairings already allow replies. To send a message from your phone, enable the Pocket connector once on your PC. If it’s already online, you can reply immediately. Reading a thread doesn’t require the connector.
 
-If you just want to read, choose **Share read-only**. You can skip the connector. Filo lists up to 120 recent Antigravity threads where you’ve sent a message. You can share up to 60 globally.
+1. Start Antigravity and sign in under the same Windows user you use for Filo. In Filo, open **Agents → Install connector**. Review and confirm.
+2. In Antigravity, open **Automations** and enable the entry starting with **Pocket**. Refresh Filo and check that the connector is ready.
+3. Open the original thread on your phone and send a message. If the thread is read-only, check the connector, reply access in **Agents** and this phone’s settings under **Paired devices → Access**.
+
+The connector can send text messages. Review and respond to approval requests in Antigravity itself.
 
 ## Start a new conversation
 
@@ -68,7 +70,7 @@ Tap **+ New chat** under **All** to pick an agent. From one agent’s tab, that 
 <a href="../../assets/draft-new-en.png"><img src="../../assets/draft-new-en.png" width="384" alt="Check the film project and model choice before tapping Send and create."></a>
 
 - **Codex** needs access to **Projects** or **All shared**, plus **More access → New chat**. If the last project is unavailable, choose another. Check the full path for folders with the same name.
-- **Antigravity** can only create threads in the Pocket connector’s own project. Keep a compatible connector online and enable replies for the shared threads. On this phone’s access screen, you also need **All shared**, **Allow replies** and **Create in connector project**. Only the creating device sees the new thread during this session. Select it again on the PC after a restart or a change to sharing. To keep access narrow, start the thread on the PC and share just that one.
+- **Antigravity** can start a conversation only in the Pocket connector’s dedicated project. Keep the connector online and allow replies. On Windows, this phone needs **All shared**, **Allow replies** and the separate **Create in connector project** permission. Threads created through the connector are private to the creating device for that session. To work in an existing project, start the conversation on your PC and open it on your phone.
 
 For a conversation outside a project, start on the PC. When starting a project thread on Android, tap **Send and create** once. If the receipt is uncertain, check recent threads and the original project before trying again.
 
